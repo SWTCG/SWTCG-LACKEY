@@ -32,7 +32,7 @@ Zannah (B)	RO2	ROT030_Zannah_B	D	Character	Force Sensitive Child	3	40	2	2	R	30		
 Bouncer Flock	RO2	ROT031_Bouncer_Flock	N	Ground	Bouncer Creature Squad	4	50	0	5	U	31		Each of your units in the Ground arena gets "Foresight: Gain 1 Force"		TOR, COL2	
 Crian Maru (A)	RO2	ROT032_Crian_Maru_A	L	Character	Old Republic Jedi Knight	5	50	4	4	U	32		Foresight: Your opponent loses 2 Force. | Pay 2 Force -> Evade 2		TOR, COL2	
 Darth Bane (E)	RO2	ROT033_Darth_Bane_E	D	Character	Dark Jedi Master - Sith Lord	12	40	10	10	U	33		When Bane would be discarded from the Character arena, you may pay 2 Force. If you do, return him to your hand instead. | As long as Bane is damaged, he gets -2 power. | As long as Bane has an Equipment attached, he gets Parry 1.		TOR, COL2	
-Darth Cognus (A)	RO2	ROT034_Darth_Cognus_A	D	Character	Ikototchi Dark Jedi - Sith Apprentice	5	60	4	4	U	34		Pay 2 Force -> Cognus gets +2 power and Accuracy 1 for this attack. | Pay 2 Force -> Deflect 1 | Pay 2 Force -> Evade 2		TOR, COL2	
+Darth Cognus (A)	RO2	ROT034_Darth_Cognus_A	D	Character	Iktotchi Dark Jedi - Sith Apprentice	5	60	4	4	U	34		Pay 2 Force -> Cognus gets +2 power and Accuracy 1 for this attack. | Pay 2 Force -> Deflect 1 | Pay 2 Force -> Evade 2		TOR, COL2	
 Darth Gean (A)	RO2	ROT035_Darth_Gean_A	D	Character	Twi'lek Dark Jedi - Sith Lord	6	50	5	4	U	35		Tap, Put 3 damage counters on Darth Gean -> Discard one of your opponent's Jedi Knights or Light Sith from the Character arena.  Play only when Gean would attack and only once per game. 		TOR, COL2	
 Darth Gravid (A)	RO2	ROT036_Darth_Gravid_A	L	Character	Dark Jedi Master - Light Sith Lord	6	40	5	5	U	36		Each of your opponent's Sith in the Ground and Character arena gets -20 speed and loses Stealth. | Tap -> Discard all Equipment attached to one of your opponent's Sith in the Character arena. Play only during your build step.		TOR, COL2	
 Darth Guile (A)	RO2	ROT037_Darth_Guile_A	D	Character	Dark Jedi Master - Sith Lord	4	30	2	4	R	37		Critical Hit 2 | Parry 1 | Stealth | Pay 3 Force -> Evade 3		TOR, COL2	
@@ -85,7 +85,7 @@ Sith Buzzards	RO2	ROT084_Sith_Buzzards	D	Space/Ground	Dark Jedi - Sith Squadron	
 Sith Flier Swarm	RO2	ROT085_Sith_Flier_Swarm	D	Ground	Dark Jedi - Sith Speeder Squad	6	60	6	4	C	84		Pay 3 Force -> Evade 2 | Pay 1 Force -> Intercept		TOR, COL2	
 Sith Interceptor Squadron	RO2	ROT086_Sith_Interceptor_Squadron	D	Space	Dark Jedi - Sith Squadron	3	60	3	2	C	85				TOR, COL2	
 Sith Ritual	RO2	ROT087_Sith_Ritual	D	Mission		4				C	86		This turn, whenever one of your Dark Jedi or Sith in the Character arena attacks, you may give it +5 power for that attack. If you do, that unit does 3 damage to itself when the attack ends.		TOR, COL2	
-Sith Trainees	RO2	ROT088_Sith_Trainees	D	Ground	Force Sensitive Child -Sith Apprentice Squad	2	40	2	2	C	87		Fury 2 | Pay 1 Force -> Retaliate 1		TOR, COL2	
+Sith Trainees	RO2	ROT088_Sith_Trainees	D	Ground	Force Sensitive Child - Sith Apprentice Squad	2	40	2	2	C	87		Fury 2 | Pay 1 Force -> Retaliate 1		TOR, COL2	
 Sith Attacker	RO2	ROT083_Sith_Attacker	D	Character	Dark Jedi Knight - Sith Warrior	3	30	3	3	C	88		Armor | Pay 2 Force -> This unit gets Fury 2 for this attack.		TOR, COL2	
 Tank-Mounted Turret	RO2	ROT089_Tank_Mounted_Turret	D	Ground	Dark Jedi - Sith Fortification	6	40	6	4	C	89		Stun 2		TOR, COL2	
 Tears of a Child	RO2	ROT090_Tears_of_a_Child	N	Battle						C	90		Pay 2 Force -> Prevent up to 2 damage to one of your Force Sensitive Children. | Enhance: Pay 1 more Force -> Prevent all damage to that Force Sensitive Child instead.		TOR, COL2	

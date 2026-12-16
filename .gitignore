@@ -70,8 +70,12 @@ starwars/pluginpreferences.txt
 
 # Claude Code
 CLAUDE.md
+.claude/
 .claudeignore
 .ignore
+
+# Local notes
+/docs/
 
 # Script output
 scripts/output.txt

@@ -684,7 +684,7 @@ def generate_report(output_path=None):
             lines.append("```\n")
 
     report_text = "\n".join(lines)
-    with open(output_path, "w", encoding="utf-8") as f:
+    with open(output_path, "w", encoding="utf-8", newline="\n") as f:
         f.write(report_text)
     print(f"\nReport written to: {output_path}")
 
@@ -704,7 +704,7 @@ def generate_report(output_path=None):
             for arena, m in models.items()
         }
     }
-    with open(json_path, "w", encoding="utf-8") as f:
+    with open(json_path, "w", encoding="utf-8", newline="\n") as f:
         json.dump(json_data, f, indent=2)
     print(f"JSON data written to: {json_path}")
 

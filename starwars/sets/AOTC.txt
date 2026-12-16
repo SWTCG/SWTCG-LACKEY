@@ -162,7 +162,7 @@ Patrol Speeder	AOTC	Patrol_Speeder	N	Ground	Naboo Speeder	4	20	3	4	C	160				WOTC
 Peace on Naboo	AOTC	Peace_on_Naboo	N	Battle						C	161	*RESTRICTED	Prevent all damage done by Ground units this turn. Play only before any unit in the Ground arena attacks.		WR, VR, WOTC, REP, COL1	
 Pilot's Dodge	AOTC	Pilots_Dodge	N	Battle						C	162		Pay 2 Force -> Prevent up to 2 damage to one of your Space or Ground units.		WOTC, REP, CW, COL1	
 Recon Speeder	AOTC	Recon_Speeder	N	Ground	Republic Speeder	5	30	4	3	U	163		Shields 1		WOTC, REP, CW, COL1	
-Republic Attack Gunship UH-478	AOTC	Republic_Attack_Gunship_UH_478	L	Ground	Republic Guship	6	40	6	6	C	164				WOTC, REP, CW, COL1	
+Republic Attack Gunship UH-478	AOTC	Republic_Attack_Gunship_UH_478	L	Ground	Republic Gunship	6	40	6	6	C	164				WOTC, REP, CW, COL1	
 Repulsorlift Malfunction	AOTC	Repulsorlift_Malfunction	N	Battle						C	165		Pay 5 Force -> Choose an untapped Ground unit. Tap that unit.		WOTC, REP, COL1	
 Return to Spaceport	AOTC	Return_to_Spaceport	N	Mission		1				C	166		Remove up to 4 damage counters from one of your Ground units.		WOTC, REP, COL1	
 Rickshaw	AOTC	Rickshaw	N	Ground	Tatooine Vehicle	2	20	2	2	C	167				WOTC, REP, COL1	

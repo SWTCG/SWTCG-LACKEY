@@ -2,6 +2,8 @@
 
 <dateYYMMDD>260516</dateYYMMDD>
 
+<removepath>sets/setimages/OBWN/OBWN005_Darth_Vader_s_Castle.jpg</removepath>
+
 <removepath>sets/setimages/LEG/LEGpromo_Admiral_Gar_Stazi_C.jpg</removepath>
 
 <removepath>sets/setimages/OBWN/OBWN016_Obi_Wan_Kenobi_E2.jpg</removepath>
