@@ -3,6 +3,9 @@ Name Changes:
 - Dishonestly Among Thieves -> Dishonesty Among Thieves (extra 'L' removed)
 - General Leia Organa Solo's Dispair (A) -> General Leia Organa Solo's Despair (A) (spelling fixed)
 - Strength of Anakin -> Strength of Anakitus (name fixed to match the card)
+- Being the Race -> Begin the Race (spelling fixed)
+- Auxilliary Fuel Pod -> Auxiliary Fuel Pod (spelling fixed)
+- Catina Brawl -> Cantina Brawl (spelling fixed)
 
 1 Feb 2026
 ----------------

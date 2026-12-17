@@ -1,5 +1,5 @@
 Name	Set	ImageFile	Side	Type	Subtype	Cost	Speed	Power	Health	Rarity	Number	Usage	Text	Script	Classification	DraftRarity
-Abde Akaan (A)	MAM	MAMsub_Abde_Akaan_A	N	Subordinate	Character - Mandalorian Mercenary		30	3	3	S			Avenge 3 | [Tap] -> Disrupt an activated or triggered ability		STAND, COL5	
+Abde Akaan (A)	MAM	MAMsub_Abde_Akaan_A	N	Subordinate	Character - Mandalorian Mercenary		30	3	3	S			Avenge 3 | [Tap] -> Disrupt an activated or triggered ability.		STAND, COL5	
 Acht'Ahhn Siseneg (A)	MAM	MAMsub_Acht_Ahhn_Siseneg_A	N	Subordinate	Character - Mandalorian Mercenary		50	3	3	S			Avenge 3 | Armor		STAND, COL5	
 Augisadan Vok (A)	MAM	MAMsub_Augisadan_Vok_A	N	Subordinate	Character - Mandalorian Mercenary		50	3	3	S			Accuracy 1 | Critical Hit 2		STAND, COL5	
 Dara Talmav (A)	MAM	MAMsub_Dara_Talmav_A	N	Subordinate	Character - Mandalorian Mercenary		30	2	4	S			Area Damage 2 | Avenge 2		STAND, COL5	
