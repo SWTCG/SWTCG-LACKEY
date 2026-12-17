@@ -142,7 +142,7 @@ def cleanGameText(text):
                 .replace('"', '"')
                 .replace('"', '"')
                 .replace("'", "'")
-                .replace("½", "Tap"))
+                .replace("½", "[Tap]"))
     return text
 
 
