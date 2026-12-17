@@ -41,7 +41,8 @@ _CONTINUATION_ENDERS = re.compile(
     r'\btimes$|\bhas$|\bhave$|'
     r'\byour$|'                         # possessive mid-phrase (e.g. "remove counters from your / Resource")
     r'\d/\d+$|'                         # stat block (cost/power/health) mid-phrase, e.g. "1 50/3/3 / CardName"
-    r'\bYuuzhan$'                       # "Yuuzhan Vong" wrapped across lines
+    r'\bYuuzhan$|'                      # "Yuuzhan Vong" wrapped across lines
+    r'\[Pilot\][^.]* Pilot\.$'          # pilot header wrapped before "The X gets:"
     r')',
     re.IGNORECASE
 )
@@ -117,6 +118,9 @@ def processGameText(layer, is_subordinate=False):
                     .replace("\u201d", '"')
                     .replace("\u2018", "'")
                     .replace("\u2019", "'"))
+        # Pilot format: "[Pilot] X Pilot. The X gets: *ability *ability"
+        text = re.sub(r'\[Pilot\] *', '[Pilot] ', text)
+        text = re.sub(r'\* +', '*', text)
         # Identify italic lines (flavor text on subordinate cards only)
         italic_lines = _italic_line_indices(layer) if is_subordinate else set()
         # Split on line breaks and decide: new clause (|) or continuation (space)
