@@ -83,7 +83,9 @@ function findMatches(layers, regex) {
     return found;
 }
 
-// Edit > Find and Replace Text on every visible text layer. Keeps each character's formatting.
+// Edit > Find and Replace Text on the selected text layer only. Keeps each character's formatting.
+// "Search All Layers" stays off: searching a layer makes Photoshop re-lay out its text with this
+// machine's fonts, which shifts the spacing of layers the fix doesn't touch.
 function photoshopReplace(find, replace) {
     var d = new ActionDescriptor(), r = new ActionReference();
     r.putProperty(stringIDToTypeID("property"), stringIDToTypeID("findReplace"));
@@ -92,13 +94,18 @@ function photoshopReplace(find, replace) {
     var u = new ActionDescriptor();
     u.putString(stringIDToTypeID("find"), find);
     u.putString(stringIDToTypeID("replace"), replace);
-    u.putBoolean(stringIDToTypeID("checkAll"), true);
+    u.putBoolean(stringIDToTypeID("checkAll"), false);
     u.putBoolean(stringIDToTypeID("forward"), true);
     u.putBoolean(stringIDToTypeID("caseSensitive"), true);
     u.putBoolean(stringIDToTypeID("wholeWord"), false);
     u.putBoolean(stringIDToTypeID("ignoreAccents"), false);
     d.putObject(stringIDToTypeID("using"), stringIDToTypeID("findReplace"), u);
     executeAction(stringIDToTypeID("replace"), d, DialogModes.NO);
+}
+
+function indexOfLayer(list, layer) {
+    for (var i = 0; i < list.length; i++) if (list[i] === layer) return i;
+    return -1;
 }
 
 function layerSize(layer) {
@@ -136,7 +143,8 @@ function applyFixes(doc, fixes) {
             if (matches[j].text.indexOf("\r") !== -1) {
                 errors.push("\"" + fix.find + "\" spans a line break in " + matches[j].layer.name + "; fix it by hand (line " + fix.line + ")");
             }
-            exact[matches[j].text] = matches[j].layer;
+            if (!exact[matches[j].text]) exact[matches[j].text] = [];
+            if (indexOfLayer(exact[matches[j].text], matches[j].layer) === -1) exact[matches[j].text].push(matches[j].layer);
             sizesBefore.push({ layer: matches[j].layer, size: layerSize(matches[j].layer) });
         }
         plans.push({ fix: fix, exact: exact });
@@ -150,9 +158,12 @@ function applyFixes(doc, fixes) {
         for (var text in plan.exact) {
             var replacement = matchCase(text, plan.fix.replace);
             expected = expected.split(text).join(replacement);
-            // Find and Replace is unavailable while an image layer is selected.
-            doc.activeLayer = plan.exact[text];
-            photoshopReplace(text, replacement);
+            // Select each layer the text is on: the search covers only the selected layer,
+            // and Find and Replace is unavailable while an image layer is selected.
+            for (var li = 0; li < plan.exact[text].length; li++) {
+                doc.activeLayer = plan.exact[text][li];
+                photoshopReplace(text, replacement);
+            }
         }
         if (allText(doc) !== expected) {
             errors.push("\"" + plan.fix.find + "\" -> \"" + plan.fix.replace + "\" didn't change the text as expected (line " + plan.fix.line + ")");
