@@ -2,6 +2,44 @@
 
 <dateYYMMDD>260516</dateYYMMDD>
 
+<removepath>sets/setimages/15TH/15thpromo_Skywalker_Legacy.jpg</removepath>
+<removepath>sets/setimages/AAA/AAA121_Galidraan_Battleground.jpg</removepath>
+<removepath>sets/setimages/ALTA/ALTA047_Finn_Q.jpg</removepath>
+<removepath>sets/setimages/ALTA/ALTA274_Resistance_Heroes_F.jpg</removepath>
+<removepath>sets/setimages/ALTA/ALTA282_Stormtrooper_Sentry_Squad.jpg</removepath>
+<removepath>sets/setimages/ALTA/ALTA332_Death_Star_Gunners.jpg</removepath>
+<removepath>sets/setimages/ALTA/ALTA446_TIE_Swarm.jpg</removepath>
+<removepath>sets/setimages/ALTA/ALTApromo_Resistance_Heroes_F_1.jpg</removepath>
+<removepath>sets/setimages/ALTA/ALTApromo_Resistance_Heroes_F_2.jpg</removepath>
+<removepath>sets/setimages/ALTA/ALTAsub_Space_Stormtrooper.jpg</removepath>
+<removepath>sets/setimages/BAE/BAE164_R2_D2_Z.jpg</removepath>
+<removepath>sets/setimages/BF/BF037_Elite_Y_wing.jpg</removepath>
+<removepath>sets/setimages/BOBF/BOBF112_Din_Djarin_K.jpg</removepath>
+<removepath>sets/setimages/BOBF/BOBF122_Grogu_K.jpg</removepath>
+<removepath>sets/setimages/FOR/FOR061_Admiral_Kassius_Konstantine_B.jpg</removepath>
+<removepath>sets/setimages/FOR/FOR085_Governor_Arihnda_Pryce_B.jpg</removepath>
+<removepath>sets/setimages/HWN/HWN15_Grand_Inquisitor_F.jpg</removepath>
+<removepath>sets/setimages/LEG/LEG026_Darth_Nihl_A.jpg</removepath>
+<removepath>sets/setimages/LEG/LEG051_Karness_Muur_s_Talisman_B.jpg</removepath>
+<removepath>sets/setimages/LEG/LEG103_Admiral_Gar_Stazi_B.jpg</removepath>
+<removepath>sets/setimages/LEG/LEG131_Darth_Talon_C.jpg</removepath>
+<removepath>sets/setimages/LEG/LEG144_Gunner_Yage_A.jpg</removepath>
+<removepath>sets/setimages/LEG/LEG146_Hogrum_Chalk_A.jpg</removepath>
+<removepath>sets/setimages/LEG/LEG166_Mon_Calamari_Evacuation_Fleet.jpg</removepath>
+<removepath>sets/setimages/LEG/LEG268_Rogue_Squadron_Pilot.jpg</removepath>
+<removepath>sets/setimages/LEG/LEG287_Sith_Trooper_Pilot.jpg</removepath>
+<removepath>sets/setimages/RO/RO070_Captain_Kado_Oquone.jpg</removepath>
+<removepath>sets/setimages/RS/RSsub_Malrev_TIE_Squadron.jpg</removepath>
+<removepath>sets/setimages/SBS/SBS097_Kell_Tainer_A.jpg</removepath>
+<removepath>sets/setimages/SOR/SOR005_Chopper_Base.jpg</removepath>
+<removepath>sets/setimages/TDT/TDT151_Jedi_Insurgent.jpg</removepath>
+<removepath>sets/setimages/TLJ/TLJ057_Supremacy_A.jpg</removepath>
+<removepath>sets/setimages/TM/TM197_Kubaz_Ferryman.jpg</removepath>
+<removepath>sets/setimages/TMW/TMW123_Remnant_Freighter_Pilot.jpg</removepath>
+<removepath>sets/setimages/TOR/TOR024_Political_Unrest.jpg</removepath>
+<removepath>sets/setimages/TUF/TUF060_Jeedai_Heresy.jpg</removepath>
+<removepath>sets/setimages/VDR/VDR016_Devastator_E.jpg</removepath>
+<removepath>sets/setimages/VV2/VV2sub_Factory_Sentry_Squad.jpg</removepath>
 <removepath>sets/setimages/OBWN/OBWN005_Darth_Vader_s_Castle.jpg</removepath>
 
 <removepath>sets/setimages/LEG/LEGpromo_Admiral_Gar_Stazi_C.jpg</removepath>

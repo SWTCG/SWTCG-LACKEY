@@ -341,7 +341,7 @@ AAA/AAA117_Eldra_Kaitis_A.jpg	https://raw.githubusercontent.com/SWTCG/SWTCG-LACK
 AAA/AAA118_Emissaries_to_Malastare.jpg	https://raw.githubusercontent.com/SWTCG/SWTCG-LACKEY/refs/heads/TMR/starwars/sets/setimages/AAA/AAA118_Emissaries_to_Malastare.jpg	
 AAA/AAA119_Fett_Homestead.jpg	https://raw.githubusercontent.com/SWTCG/SWTCG-LACKEY/refs/heads/TMR/starwars/sets/setimages/AAA/AAA119_Fett_Homestead.jpg	
 AAA/AAA120_Final_Showdown.jpg	https://raw.githubusercontent.com/SWTCG/SWTCG-LACKEY/refs/heads/TMR/starwars/sets/setimages/AAA/AAA120_Final_Showdown.jpg	
-AAA/AAA121_Galidraan_Battleground.jpg	https://raw.githubusercontent.com/SWTCG/SWTCG-LACKEY/refs/heads/TMR/starwars/sets/setimages/AAA/AAA121_Galidraan_Battleground.jpg	
+AAA/AAA121_Galidraan_Battleground_v2.jpg	https://raw.githubusercontent.com/SWTCG/SWTCG-LACKEY/refs/heads/TMR/starwars/sets/setimages/AAA/AAA121_Galidraan_Battleground_v2.jpg	
 AAA/AAA122_Hunter_s_Call.jpg	https://raw.githubusercontent.com/SWTCG/SWTCG-LACKEY/refs/heads/TMR/starwars/sets/setimages/AAA/AAA122_Hunter_s_Call.jpg	
 AAA/AAA123_Hush_98_Comlink.jpg	https://raw.githubusercontent.com/SWTCG/SWTCG-LACKEY/refs/heads/TMR/starwars/sets/setimages/AAA/AAA123_Hush_98_Comlink.jpg	
 AAA/AAA124_Jedi_Master_and_Apprentice_M.jpg	https://raw.githubusercontent.com/SWTCG/SWTCG-LACKEY/refs/heads/TMR/starwars/sets/setimages/AAA/AAA124_Jedi_Master_and_Apprentice_M.jpg	
@@ -793,7 +793,7 @@ ALTA/ALTA043_Executor_E.jpg	https://raw.githubusercontent.com/SWTCG/SWTCG-LACKEY
 ALTA/ALTA044_Feel_the_Force.jpg	https://raw.githubusercontent.com/SWTCG/SWTCG-LACKEY/refs/heads/TMR/starwars/sets/setimages/ALTA/ALTA044_Feel_the_Force.jpg	
 ALTA/ALTA045_Final_Order_Sith_Fleet_F.jpg	https://raw.githubusercontent.com/SWTCG/SWTCG-LACKEY/refs/heads/TMR/starwars/sets/setimages/ALTA/ALTA045_Final_Order_Sith_Fleet_F.jpg	
 ALTA/ALTA046_Finalizer_C.jpg	https://raw.githubusercontent.com/SWTCG/SWTCG-LACKEY/refs/heads/TMR/starwars/sets/setimages/ALTA/ALTA046_Finalizer_C.jpg	
-ALTA/ALTA047_Finn_Q.jpg	https://raw.githubusercontent.com/SWTCG/SWTCG-LACKEY/refs/heads/TMR/starwars/sets/setimages/ALTA/ALTA047_Finn_Q.jpg	
+ALTA/ALTA047_Finn_Q_v2.jpg	https://raw.githubusercontent.com/SWTCG/SWTCG-LACKEY/refs/heads/TMR/starwars/sets/setimages/ALTA/ALTA047_Finn_Q_v2.jpg	
 ALTA/ALTA048_Fire_at_Will.jpg	https://raw.githubusercontent.com/SWTCG/SWTCG-LACKEY/refs/heads/TMR/starwars/sets/setimages/ALTA/ALTA048_Fire_at_Will.jpg	
 ALTA/ALTA049_First_Order_Fire_Team.jpg	https://raw.githubusercontent.com/SWTCG/SWTCG-LACKEY/refs/heads/TMR/starwars/sets/setimages/ALTA/ALTA049_First_Order_Fire_Team.jpg	
 ALTA/ALTA050_Force_Absorption.jpg	https://raw.githubusercontent.com/SWTCG/SWTCG-LACKEY/refs/heads/TMR/starwars/sets/setimages/ALTA/ALTA050_Force_Absorption.jpg	
@@ -1020,7 +1020,7 @@ ALTA/ALTA270_Rebel_Heroes_A.jpg	https://raw.githubusercontent.com/SWTCG/SWTCG-LA
 ALTA/ALTA271_Rebel_Pilot_Helmet.jpg	https://raw.githubusercontent.com/SWTCG/SWTCG-LACKEY/refs/heads/TMR/starwars/sets/setimages/ALTA/ALTA271_Rebel_Pilot_Helmet.jpg	
 ALTA/ALTA272_Red_Squadron_E.jpg	https://raw.githubusercontent.com/SWTCG/SWTCG-LACKEY/refs/heads/TMR/starwars/sets/setimages/ALTA/ALTA272_Red_Squadron_E.jpg	
 ALTA/ALTA273_Republic_Heroes_A.jpg	https://raw.githubusercontent.com/SWTCG/SWTCG-LACKEY/refs/heads/TMR/starwars/sets/setimages/ALTA/ALTA273_Republic_Heroes_A.jpg	
-ALTA/ALTA274_Resistance_Heroes_F.jpg	https://raw.githubusercontent.com/SWTCG/SWTCG-LACKEY/refs/heads/TMR/starwars/sets/setimages/ALTA/ALTA274_Resistance_Heroes_F.jpg	
+ALTA/ALTA274_Resistance_Heroes_F_v2.jpg	https://raw.githubusercontent.com/SWTCG/SWTCG-LACKEY/refs/heads/TMR/starwars/sets/setimages/ALTA/ALTA274_Resistance_Heroes_F_v2.jpg	
 ALTA/ALTA275_Resistance_High_Command_E.jpg	https://raw.githubusercontent.com/SWTCG/SWTCG-LACKEY/refs/heads/TMR/starwars/sets/setimages/ALTA/ALTA275_Resistance_High_Command_E.jpg	
 ALTA/ALTA276_Rey_U.jpg	https://raw.githubusercontent.com/SWTCG/SWTCG-LACKEY/refs/heads/TMR/starwars/sets/setimages/ALTA/ALTA276_Rey_U.jpg	
 ALTA/ALTA277_Rey_s_Speeder_B.jpg	https://raw.githubusercontent.com/SWTCG/SWTCG-LACKEY/refs/heads/TMR/starwars/sets/setimages/ALTA/ALTA277_Rey_s_Speeder_B.jpg	
@@ -1028,7 +1028,7 @@ ALTA/ALTA278_Separatist_Villains_A.jpg	https://raw.githubusercontent.com/SWTCG/S
 ALTA/ALTA279_Skywalker_Family_C.jpg	https://raw.githubusercontent.com/SWTCG/SWTCG-LACKEY/refs/heads/TMR/starwars/sets/setimages/ALTA/ALTA279_Skywalker_Family_C.jpg	
 ALTA/ALTA280_Slave_I_S.jpg	https://raw.githubusercontent.com/SWTCG/SWTCG-LACKEY/refs/heads/TMR/starwars/sets/setimages/ALTA/ALTA280_Slave_I_S.jpg	
 ALTA/ALTA281_Solo_Family_D.jpg	https://raw.githubusercontent.com/SWTCG/SWTCG-LACKEY/refs/heads/TMR/starwars/sets/setimages/ALTA/ALTA281_Solo_Family_D.jpg	
-ALTA/ALTA282_Stormtrooper_Sentry_Squad.jpg	https://raw.githubusercontent.com/SWTCG/SWTCG-LACKEY/refs/heads/TMR/starwars/sets/setimages/ALTA/ALTA282_Stormtrooper_Sentry_Squad.jpg	
+ALTA/ALTA282_Stormtrooper_Sentry_Squad_v2.jpg	https://raw.githubusercontent.com/SWTCG/SWTCG-LACKEY/refs/heads/TMR/starwars/sets/setimages/ALTA/ALTA282_Stormtrooper_Sentry_Squad_v2.jpg	
 ALTA/ALTA283_Tantive_IV_H.jpg	https://raw.githubusercontent.com/SWTCG/SWTCG-LACKEY/refs/heads/TMR/starwars/sets/setimages/ALTA/ALTA283_Tantive_IV_H.jpg	
 ALTA/ALTA284_The_Saga_Continues.jpg	https://raw.githubusercontent.com/SWTCG/SWTCG-LACKEY/refs/heads/TMR/starwars/sets/setimages/ALTA/ALTA284_The_Saga_Continues.jpg	
 ALTA/ALTA285_Too_Much_of_His_Father_in_Him.jpg	https://raw.githubusercontent.com/SWTCG/SWTCG-LACKEY/refs/heads/TMR/starwars/sets/setimages/ALTA/ALTA285_Too_Much_of_His_Father_in_Him.jpg	
@@ -1078,7 +1078,7 @@ ALTA/ALTA328_Crait_First_Order_Attack_Squad.jpg	https://raw.githubusercontent.co
 ALTA/ALTA329_Crait_Resistance_Defense_Squad.jpg	https://raw.githubusercontent.com/SWTCG/SWTCG-LACKEY/refs/heads/TMR/starwars/sets/setimages/ALTA/ALTA329_Crait_Resistance_Defense_Squad.jpg	
 ALTA/ALTA330_Darth_Sidious_S.jpg	https://raw.githubusercontent.com/SWTCG/SWTCG-LACKEY/refs/heads/TMR/starwars/sets/setimages/ALTA/ALTA330_Darth_Sidious_S.jpg	
 ALTA/ALTA331_Darth_Vader_I2.jpg	https://raw.githubusercontent.com/SWTCG/SWTCG-LACKEY/refs/heads/TMR/starwars/sets/setimages/ALTA/ALTA331_Darth_Vader_I2.jpg	
-ALTA/ALTA332_Death_Star_Gunners.jpg	https://raw.githubusercontent.com/SWTCG/SWTCG-LACKEY/refs/heads/TMR/starwars/sets/setimages/ALTA/ALTA332_Death_Star_Gunners.jpg	
+ALTA/ALTA332_Death_Star_Gunners_v2.jpg	https://raw.githubusercontent.com/SWTCG/SWTCG-LACKEY/refs/heads/TMR/starwars/sets/setimages/ALTA/ALTA332_Death_Star_Gunners_v2.jpg	
 ALTA/ALTA333_Decoy_Cruiser.jpg	https://raw.githubusercontent.com/SWTCG/SWTCG-LACKEY/refs/heads/TMR/starwars/sets/setimages/ALTA/ALTA333_Decoy_Cruiser.jpg	
 ALTA/ALTA334_Dorme_A.jpg	https://raw.githubusercontent.com/SWTCG/SWTCG-LACKEY/refs/heads/TMR/starwars/sets/setimages/ALTA/ALTA334_Dorme_A.jpg	
 ALTA/ALTA335_Droid_Attack_Wing.jpg	https://raw.githubusercontent.com/SWTCG/SWTCG-LACKEY/refs/heads/TMR/starwars/sets/setimages/ALTA/ALTA335_Droid_Attack_Wing.jpg	
@@ -1192,7 +1192,7 @@ ALTA/ALTA442_The_Story_Lives_Forever.jpg	https://raw.githubusercontent.com/SWTCG
 ALTA/ALTA443_This_is_Where_the_Fun_Begins.jpg	https://raw.githubusercontent.com/SWTCG/SWTCG-LACKEY/refs/heads/TMR/starwars/sets/setimages/ALTA/ALTA443_This_is_Where_the_Fun_Begins.jpg	
 ALTA/ALTA444_Thumbs_Up.jpg	https://raw.githubusercontent.com/SWTCG/SWTCG-LACKEY/refs/heads/TMR/starwars/sets/setimages/ALTA/ALTA444_Thumbs_Up.jpg	
 ALTA/ALTA445_TIE_Support_Squadron.jpg	https://raw.githubusercontent.com/SWTCG/SWTCG-LACKEY/refs/heads/TMR/starwars/sets/setimages/ALTA/ALTA445_TIE_Support_Squadron.jpg	
-ALTA/ALTA446_TIE_Swarm.jpg	https://raw.githubusercontent.com/SWTCG/SWTCG-LACKEY/refs/heads/TMR/starwars/sets/setimages/ALTA/ALTA446_TIE_Swarm.jpg	
+ALTA/ALTA446_TIE_Swarm_v2.jpg	https://raw.githubusercontent.com/SWTCG/SWTCG-LACKEY/refs/heads/TMR/starwars/sets/setimages/ALTA/ALTA446_TIE_Swarm_v2.jpg	
 ALTA/ALTA447_Trooper_1138.jpg	https://raw.githubusercontent.com/SWTCG/SWTCG-LACKEY/refs/heads/TMR/starwars/sets/setimages/ALTA/ALTA447_Trooper_1138.jpg	
 ALTA/ALTA448_Victory_Celebrants.jpg	https://raw.githubusercontent.com/SWTCG/SWTCG-LACKEY/refs/heads/TMR/starwars/sets/setimages/ALTA/ALTA448_Victory_Celebrants.jpg	
 ALTA/ALTA449_Victory_Celebration.jpg	https://raw.githubusercontent.com/SWTCG/SWTCG-LACKEY/refs/heads/TMR/starwars/sets/setimages/ALTA/ALTA449_Victory_Celebration.jpg	
@@ -1294,8 +1294,8 @@ ALTA/ALTApromo_Republic_Heroes_A_1.jpg	https://raw.githubusercontent.com/SWTCG/S
 ALTA/ALTApromo_Republic_Heroes_A_2.jpg	https://raw.githubusercontent.com/SWTCG/SWTCG-LACKEY/refs/heads/TMR/starwars/sets/setimages/ALTA/ALTApromo_Republic_Heroes_A_2.jpg	
 ALTA/ALTApromo_Rescue_Mission_1.jpg	https://raw.githubusercontent.com/SWTCG/SWTCG-LACKEY/refs/heads/TMR/starwars/sets/setimages/ALTA/ALTApromo_Rescue_Mission_1.jpg	
 ALTA/ALTApromo_Rescue_Mission_2.jpg	https://raw.githubusercontent.com/SWTCG/SWTCG-LACKEY/refs/heads/TMR/starwars/sets/setimages/ALTA/ALTApromo_Rescue_Mission_2.jpg	
-ALTA/ALTApromo_Resistance_Heroes_F_1.jpg	https://raw.githubusercontent.com/SWTCG/SWTCG-LACKEY/refs/heads/TMR/starwars/sets/setimages/ALTA/ALTApromo_Resistance_Heroes_F_1.jpg	
-ALTA/ALTApromo_Resistance_Heroes_F_2.jpg	https://raw.githubusercontent.com/SWTCG/SWTCG-LACKEY/refs/heads/TMR/starwars/sets/setimages/ALTA/ALTApromo_Resistance_Heroes_F_2.jpg	
+ALTA/ALTApromo_Resistance_Heroes_F_1_v2.jpg	https://raw.githubusercontent.com/SWTCG/SWTCG-LACKEY/refs/heads/TMR/starwars/sets/setimages/ALTA/ALTApromo_Resistance_Heroes_F_1_v2.jpg	
+ALTA/ALTApromo_Resistance_Heroes_F_2_v2.jpg	https://raw.githubusercontent.com/SWTCG/SWTCG-LACKEY/refs/heads/TMR/starwars/sets/setimages/ALTA/ALTApromo_Resistance_Heroes_F_2_v2.jpg	
 ALTA/ALTApromo_Rey_T.jpg	https://raw.githubusercontent.com/SWTCG/SWTCG-LACKEY/refs/heads/TMR/starwars/sets/setimages/ALTA/ALTApromo_Rey_T.jpg	
 ALTA/ALTApromo_Separatist_Villains_A_1.jpg	https://raw.githubusercontent.com/SWTCG/SWTCG-LACKEY/refs/heads/TMR/starwars/sets/setimages/ALTA/ALTApromo_Separatist_Villains_A_1.jpg	
 ALTA/ALTApromo_Separatist_Villains_A_2.jpg	https://raw.githubusercontent.com/SWTCG/SWTCG-LACKEY/refs/heads/TMR/starwars/sets/setimages/ALTA/ALTApromo_Separatist_Villains_A_2.jpg	
@@ -1390,7 +1390,7 @@ ALTA/ALTAsub_Sith_Detachment.jpg	https://raw.githubusercontent.com/SWTCG/SWTCG-L
 ALTA/ALTAsub_Soldiers.jpg	https://raw.githubusercontent.com/SWTCG/SWTCG-LACKEY/refs/heads/TMR/starwars/sets/setimages/ALTA/ALTAsub_Soldiers.jpg	
 ALTA/ALTAsub_Space_Debris.jpg	https://raw.githubusercontent.com/SWTCG/SWTCG-LACKEY/refs/heads/TMR/starwars/sets/setimages/ALTA/ALTAsub_Space_Debris.jpg	
 ALTA/ALTAsub_Space_Garbage_v2.jpg	https://raw.githubusercontent.com/SWTCG/SWTCG-LACKEY/refs/heads/TMR/starwars/sets/setimages/ALTA/ALTAsub_Space_Garbage_v2.jpg	
-ALTA/ALTAsub_Space_Stormtrooper.jpg	https://raw.githubusercontent.com/SWTCG/SWTCG-LACKEY/refs/heads/TMR/starwars/sets/setimages/ALTA/ALTAsub_Space_Stormtrooper.jpg	
+ALTA/ALTAsub_Space_Stormtrooper_v2.jpg	https://raw.githubusercontent.com/SWTCG/SWTCG-LACKEY/refs/heads/TMR/starwars/sets/setimages/ALTA/ALTAsub_Space_Stormtrooper_v2.jpg	
 ALTA/ALTAsub_Spare_Parts_Canister.jpg	https://raw.githubusercontent.com/SWTCG/SWTCG-LACKEY/refs/heads/TMR/starwars/sets/setimages/ALTA/ALTAsub_Spare_Parts_Canister.jpg	
 ALTA/ALTAsub_Speeder.jpg	https://raw.githubusercontent.com/SWTCG/SWTCG-LACKEY/refs/heads/TMR/starwars/sets/setimages/ALTA/ALTAsub_Speeder.jpg	
 ALTA/ALTAsub_Squad.jpg	https://raw.githubusercontent.com/SWTCG/SWTCG-LACKEY/refs/heads/TMR/starwars/sets/setimages/ALTA/ALTAsub_Squad.jpg	
@@ -1942,7 +1942,7 @@ BAE/BAE160_Pelta_Class_Medical_Frigate.jpg	https://raw.githubusercontent.com/SWT
 BAE/BAE161_Poe_s_Starfighter_H.jpg	https://raw.githubusercontent.com/SWTCG/SWTCG-LACKEY/refs/heads/TMR/starwars/sets/setimages/BAE/BAE161_Poe_s_Starfighter_H.jpg	
 BAE/BAE162_Portable_Computer.jpg	https://raw.githubusercontent.com/SWTCG/SWTCG-LACKEY/refs/heads/TMR/starwars/sets/setimages/BAE/BAE162_Portable_Computer.jpg	
 BAE/BAE163_Power_To_Save_Them.jpg	https://raw.githubusercontent.com/SWTCG/SWTCG-LACKEY/refs/heads/TMR/starwars/sets/setimages/BAE/BAE163_Power_To_Save_Them.jpg	
-BAE/BAE164_R2_D2_Z.jpg	https://raw.githubusercontent.com/SWTCG/SWTCG-LACKEY/refs/heads/TMR/starwars/sets/setimages/BAE/BAE164_R2_D2_Z.jpg	
+BAE/BAE164_R2_D2_Z_v2.jpg	https://raw.githubusercontent.com/SWTCG/SWTCG-LACKEY/refs/heads/TMR/starwars/sets/setimages/BAE/BAE164_R2_D2_Z_v2.jpg	
 BAE/BAE165_Readiness.jpg	https://raw.githubusercontent.com/SWTCG/SWTCG-LACKEY/refs/heads/TMR/starwars/sets/setimages/BAE/BAE165_Readiness.jpg	
 BAE/BAE166_Red_Honeycomb_Zone.jpg	https://raw.githubusercontent.com/SWTCG/SWTCG-LACKEY/refs/heads/TMR/starwars/sets/setimages/BAE/BAE166_Red_Honeycomb_Zone.jpg	
 BAE/BAE167_Resetting_the_System.jpg	https://raw.githubusercontent.com/SWTCG/SWTCG-LACKEY/refs/heads/TMR/starwars/sets/setimages/BAE/BAE167_Resetting_the_System.jpg	
@@ -2060,7 +2060,7 @@ BF/BF033_Boba_Fett_R.jpg	https://raw.githubusercontent.com/SWTCG/SWTCG-LACKEY/re
 BF/BF034_Del_Meeko_A.jpg	https://raw.githubusercontent.com/SWTCG/SWTCG-LACKEY/refs/heads/TMR/starwars/sets/setimages/BF/BF034_Del_Meeko_A.jpg	
 BF/BF035_Drop_Zone_Landing.jpg	https://raw.githubusercontent.com/SWTCG/SWTCG-LACKEY/refs/heads/TMR/starwars/sets/setimages/BF/BF035_Drop_Zone_Landing.jpg	
 BF/BF036_Elite_TIE_Bomber.jpg	https://raw.githubusercontent.com/SWTCG/SWTCG-LACKEY/refs/heads/TMR/starwars/sets/setimages/BF/BF036_Elite_TIE_Bomber.jpg	
-BF/BF037_Elite_Y_wing.jpg	https://raw.githubusercontent.com/SWTCG/SWTCG-LACKEY/refs/heads/TMR/starwars/sets/setimages/BF/BF037_Elite_Y_wing.jpg	
+BF/BF037_Elite_Y_wing_v2.jpg	https://raw.githubusercontent.com/SWTCG/SWTCG-LACKEY/refs/heads/TMR/starwars/sets/setimages/BF/BF037_Elite_Y_wing_v2.jpg	
 BF/BF038_Han_Solo_U.jpg	https://raw.githubusercontent.com/SWTCG/SWTCG-LACKEY/refs/heads/TMR/starwars/sets/setimages/BF/BF038_Han_Solo_U.jpg	
 BF/BF039_Hoth_AT_ST.jpg	https://raw.githubusercontent.com/SWTCG/SWTCG-LACKEY/refs/heads/TMR/starwars/sets/setimages/BF/BF039_Hoth_AT_ST.jpg	
 BF/BF040_Hoth_Battlefront.jpg	https://raw.githubusercontent.com/SWTCG/SWTCG-LACKEY/refs/heads/TMR/starwars/sets/setimages/BF/BF040_Hoth_Battlefront.jpg	
@@ -2636,7 +2636,7 @@ BOBF/BOBF108_Boba_s_Rancor_C.jpg	https://raw.githubusercontent.com/SWTCG/SWTCG-L
 BOBF/BOBF109_Cad_Bane_I.jpg	https://raw.githubusercontent.com/SWTCG/SWTCG-LACKEY/refs/heads/TMR/starwars/sets/setimages/BOBF/BOBF109_Cad_Bane_I.jpg	
 BOBF/BOBF110_Camie_and_Fixer_A.jpg	https://raw.githubusercontent.com/SWTCG/SWTCG-LACKEY/refs/heads/TMR/starwars/sets/setimages/BOBF/BOBF110_Camie_and_Fixer_A.jpg	
 BOBF/BOBF111_Cryogenic_Density_Combustion_Booster.jpg	https://raw.githubusercontent.com/SWTCG/SWTCG-LACKEY/refs/heads/TMR/starwars/sets/setimages/BOBF/BOBF111_Cryogenic_Density_Combustion_Booster.jpg	
-BOBF/BOBF112_Din_Djarin_K.jpg	https://raw.githubusercontent.com/SWTCG/SWTCG-LACKEY/refs/heads/TMR/starwars/sets/setimages/BOBF/BOBF112_Din_Djarin_K.jpg	
+BOBF/BOBF112_Din_Djarin_K_v2.jpg	https://raw.githubusercontent.com/SWTCG/SWTCG-LACKEY/refs/heads/TMR/starwars/sets/setimages/BOBF/BOBF112_Din_Djarin_K_v2.jpg	
 BOBF/BOBF113_Din_s_N_1_Starfighter_C_v2.jpg	https://raw.githubusercontent.com/SWTCG/SWTCG-LACKEY/refs/heads/TMR/starwars/sets/setimages/BOBF/BOBF113_Din_s_N_1_Starfighter_C_v2.jpg	
 BOBF/BOBF114_Docked_Transport.jpg	https://raw.githubusercontent.com/SWTCG/SWTCG-LACKEY/refs/heads/TMR/starwars/sets/setimages/BOBF/BOBF114_Docked_Transport.jpg	
 BOBF/BOBF115_Dokk_Strassi_A.jpg	https://raw.githubusercontent.com/SWTCG/SWTCG-LACKEY/refs/heads/TMR/starwars/sets/setimages/BOBF/BOBF115_Dokk_Strassi_A.jpg	
@@ -2646,7 +2646,7 @@ BOBF/BOBF118_Free_Bantha.jpg	https://raw.githubusercontent.com/SWTCG/SWTCG-LACKE
 BOBF/BOBF119_Freetown_Villagers.jpg	https://raw.githubusercontent.com/SWTCG/SWTCG-LACKEY/refs/heads/TMR/starwars/sets/setimages/BOBF/BOBF119_Freetown_Villagers.jpg	
 BOBF/BOBF120_Funeral_Pyre.jpg	https://raw.githubusercontent.com/SWTCG/SWTCG-LACKEY/refs/heads/TMR/starwars/sets/setimages/BOBF/BOBF120_Funeral_Pyre.jpg	
 BOBF/BOBF121_Going_Soft.jpg	https://raw.githubusercontent.com/SWTCG/SWTCG-LACKEY/refs/heads/TMR/starwars/sets/setimages/BOBF/BOBF121_Going_Soft.jpg	
-BOBF/BOBF122_Grogu_K.jpg	https://raw.githubusercontent.com/SWTCG/SWTCG-LACKEY/refs/heads/TMR/starwars/sets/setimages/BOBF/BOBF122_Grogu_K.jpg	
+BOBF/BOBF122_Grogu_K_v2.jpg	https://raw.githubusercontent.com/SWTCG/SWTCG-LACKEY/refs/heads/TMR/starwars/sets/setimages/BOBF/BOBF122_Grogu_K_v2.jpg	
 BOBF/BOBF123_Klatooinian_Crime_Gang.jpg	https://raw.githubusercontent.com/SWTCG/SWTCG-LACKEY/refs/heads/TMR/starwars/sets/setimages/BOBF/BOBF123_Klatooinian_Crime_Gang.jpg	
 BOBF/BOBF124_Max_Rebo_Band_D.jpg	https://raw.githubusercontent.com/SWTCG/SWTCG-LACKEY/refs/heads/TMR/starwars/sets/setimages/BOBF/BOBF124_Max_Rebo_Band_D.jpg	
 BOBF/BOBF125_Nice_Long_Soak.jpg	https://raw.githubusercontent.com/SWTCG/SWTCG-LACKEY/refs/heads/TMR/starwars/sets/setimages/BOBF/BOBF125_Nice_Long_Soak.jpg	
@@ -4463,7 +4463,7 @@ FOR/FOR057_Veris_Hydan_A.jpg	https://raw.githubusercontent.com/SWTCG/SWTCG-LACKE
 FOR/FOR058_Vult_Skerris_A.jpg	https://raw.githubusercontent.com/SWTCG/SWTCG-LACKEY/refs/heads/TMR/starwars/sets/setimages/FOR/FOR058_Vult_Skerris_A.jpg	
 FOR/FOR059_World_Between_Worlds.jpg	https://raw.githubusercontent.com/SWTCG/SWTCG-LACKEY/refs/heads/TMR/starwars/sets/setimages/FOR/FOR059_World_Between_Worlds.jpg	
 FOR/FOR060_Zero_Hour.jpg	https://raw.githubusercontent.com/SWTCG/SWTCG-LACKEY/refs/heads/TMR/starwars/sets/setimages/FOR/FOR060_Zero_Hour.jpg	
-FOR/FOR061_Admiral_Kassius_Konstantine_B.jpg	https://raw.githubusercontent.com/SWTCG/SWTCG-LACKEY/refs/heads/TMR/starwars/sets/setimages/FOR/FOR061_Admiral_Kassius_Konstantine_B.jpg	
+FOR/FOR061_Admiral_Kassius_Konstantine_B_v2.jpg	https://raw.githubusercontent.com/SWTCG/SWTCG-LACKEY/refs/heads/TMR/starwars/sets/setimages/FOR/FOR061_Admiral_Kassius_Konstantine_B_v2.jpg	
 FOR/FOR062_Alexsandr_Kallus_D.jpg	https://raw.githubusercontent.com/SWTCG/SWTCG-LACKEY/refs/heads/TMR/starwars/sets/setimages/FOR/FOR062_Alexsandr_Kallus_D.jpg	
 FOR/FOR063_Bridger_Family_B.jpg	https://raw.githubusercontent.com/SWTCG/SWTCG-LACKEY/refs/heads/TMR/starwars/sets/setimages/FOR/FOR063_Bridger_Family_B.jpg	
 FOR/FOR064_C1_10P_D.jpg	https://raw.githubusercontent.com/SWTCG/SWTCG-LACKEY/refs/heads/TMR/starwars/sets/setimages/FOR/FOR064_C1_10P_D.jpg	
@@ -4487,7 +4487,7 @@ FOR/FOR081_General_Kalani_B.jpg	https://raw.githubusercontent.com/SWTCG/SWTCG-LA
 FOR/FOR082_Ghost_F.jpg	https://raw.githubusercontent.com/SWTCG/SWTCG-LACKEY/refs/heads/TMR/starwars/sets/setimages/FOR/FOR082_Ghost_F.jpg	
 FOR/FOR083_Ghost_Crew_F.jpg	https://raw.githubusercontent.com/SWTCG/SWTCG-LACKEY/refs/heads/TMR/starwars/sets/setimages/FOR/FOR083_Ghost_Crew_F.jpg	
 FOR/FOR084_Gold_Squadron_C.jpg	https://raw.githubusercontent.com/SWTCG/SWTCG-LACKEY/refs/heads/TMR/starwars/sets/setimages/FOR/FOR084_Gold_Squadron_C.jpg	
-FOR/FOR085_Governor_Arihnda_Pryce_B.jpg	https://raw.githubusercontent.com/SWTCG/SWTCG-LACKEY/refs/heads/TMR/starwars/sets/setimages/FOR/FOR085_Governor_Arihnda_Pryce_B.jpg	
+FOR/FOR085_Governor_Arihnda_Pryce_B_v2.jpg	https://raw.githubusercontent.com/SWTCG/SWTCG-LACKEY/refs/heads/TMR/starwars/sets/setimages/FOR/FOR085_Governor_Arihnda_Pryce_B_v2.jpg	
 FOR/FOR086_Grand_Admiral_Thrawn_H.jpg	https://raw.githubusercontent.com/SWTCG/SWTCG-LACKEY/refs/heads/TMR/starwars/sets/setimages/FOR/FOR086_Grand_Admiral_Thrawn_H.jpg	
 FOR/FOR087_Gregor_C.jpg	https://raw.githubusercontent.com/SWTCG/SWTCG-LACKEY/refs/heads/TMR/starwars/sets/setimages/FOR/FOR087_Gregor_C.jpg	
 FOR/FOR088_Hera_Syndulla_E.jpg	https://raw.githubusercontent.com/SWTCG/SWTCG-LACKEY/refs/heads/TMR/starwars/sets/setimages/FOR/FOR088_Hera_Syndulla_E.jpg	
@@ -4798,7 +4798,7 @@ HWN/HWN11_Fortress_Vader.jpg	https://raw.githubusercontent.com/SWTCG/SWTCG-LACKE
 HWN/HWN12_General_Grievous_P.jpg	https://raw.githubusercontent.com/SWTCG/SWTCG-LACKEY/refs/heads/TMR/starwars/sets/setimages/HWN/HWN12_General_Grievous_P.jpg
 HWN/HWN13_Gethzerion_A.jpg	https://raw.githubusercontent.com/SWTCG/SWTCG-LACKEY/refs/heads/TMR/starwars/sets/setimages/HWN/HWN13_Gethzerion_A.jpg
 HWN/HWN14_Ghostling.jpg	https://raw.githubusercontent.com/SWTCG/SWTCG-LACKEY/refs/heads/TMR/starwars/sets/setimages/HWN/HWN14_Ghostling.jpg
-HWN/HWN15_Grand_Inquisitor_F.jpg	https://raw.githubusercontent.com/SWTCG/SWTCG-LACKEY/refs/heads/TMR/starwars/sets/setimages/HWN/HWN15_Grand_Inquisitor_F.jpg
+HWN/HWN15_Grand_Inquisitor_F_v2.jpg	https://raw.githubusercontent.com/SWTCG/SWTCG-LACKEY/refs/heads/TMR/starwars/sets/setimages/HWN/HWN15_Grand_Inquisitor_F_v2.jpg
 HWN/HWN16_Great_Mothers_A.jpg	https://raw.githubusercontent.com/SWTCG/SWTCG-LACKEY/refs/heads/TMR/starwars/sets/setimages/HWN/HWN16_Great_Mothers_A.jpg
 HWN/HWN17_Hallowe_en.jpg	https://raw.githubusercontent.com/SWTCG/SWTCG-LACKEY/refs/heads/TMR/starwars/sets/setimages/HWN/HWN17_Hallowe_en.jpg
 HWN/HWN18_Hragscythe.jpg	https://raw.githubusercontent.com/SWTCG/SWTCG-LACKEY/refs/heads/TMR/starwars/sets/setimages/HWN/HWN18_Hragscythe.jpg
@@ -5574,7 +5574,7 @@ LEG/LEG022_Darth_Krayt_s_Armor_A.jpg	https://raw.githubusercontent.com/SWTCG/SWT
 LEG/LEG023_Darth_Krayt_s_Immortality_A.jpg	https://raw.githubusercontent.com/SWTCG/SWTCG-LACKEY/refs/heads/TMR/starwars/sets/setimages/LEG/LEG023_Darth_Krayt_s_Immortality_A.jpg
 LEG/LEG024_Darth_Krayt_s_Lightsabers_B_v2.jpg	https://raw.githubusercontent.com/SWTCG/SWTCG-LACKEY/refs/heads/TMR/starwars/sets/setimages/LEG/LEG024_Darth_Krayt_s_Lightsabers_B_v2.jpg
 LEG/LEG025_Darth_Maladi_A.jpg	https://raw.githubusercontent.com/SWTCG/SWTCG-LACKEY/refs/heads/TMR/starwars/sets/setimages/LEG/LEG025_Darth_Maladi_A.jpg
-LEG/LEG026_Darth_Nihl_A.jpg	https://raw.githubusercontent.com/SWTCG/SWTCG-LACKEY/refs/heads/TMR/starwars/sets/setimages/LEG/LEG026_Darth_Nihl_A.jpg
+LEG/LEG026_Darth_Nihl_A_v2.jpg	https://raw.githubusercontent.com/SWTCG/SWTCG-LACKEY/refs/heads/TMR/starwars/sets/setimages/LEG/LEG026_Darth_Nihl_A_v2.jpg
 LEG/LEG027_Darth_Stryfe_A.jpg	https://raw.githubusercontent.com/SWTCG/SWTCG-LACKEY/refs/heads/TMR/starwars/sets/setimages/LEG/LEG027_Darth_Stryfe_A.jpg
 LEG/LEG028_Darth_Talon_B.jpg	https://raw.githubusercontent.com/SWTCG/SWTCG-LACKEY/refs/heads/TMR/starwars/sets/setimages/LEG/LEG028_Darth_Talon_B.jpg
 LEG/LEG029_Darth_Wyyrlok_III_A.jpg	https://raw.githubusercontent.com/SWTCG/SWTCG-LACKEY/refs/heads/TMR/starwars/sets/setimages/LEG/LEG029_Darth_Wyyrlok_III_A.jpg
@@ -5599,7 +5599,7 @@ LEG/LEG047_Jariah_Syn_A.jpg	https://raw.githubusercontent.com/SWTCG/SWTCG-LACKEY
 LEG/LEG048_Jedi_Council_F.jpg	https://raw.githubusercontent.com/SWTCG/SWTCG-LACKEY/refs/heads/TMR/starwars/sets/setimages/LEG/LEG048_Jedi_Council_F.jpg
 LEG/LEG049_Jhoram_Bey_A.jpg	https://raw.githubusercontent.com/SWTCG/SWTCG-LACKEY/refs/heads/TMR/starwars/sets/setimages/LEG/LEG049_Jhoram_Bey_A.jpg
 LEG/LEG050_Joker_Squad_A.jpg	https://raw.githubusercontent.com/SWTCG/SWTCG-LACKEY/refs/heads/TMR/starwars/sets/setimages/LEG/LEG050_Joker_Squad_A.jpg
-LEG/LEG051_Karness_Muur_s_Talisman_B.jpg	https://raw.githubusercontent.com/SWTCG/SWTCG-LACKEY/refs/heads/TMR/starwars/sets/setimages/LEG/LEG051_Karness_Muur_s_Talisman_B.jpg
+LEG/LEG051_Karness_Muur_s_Talisman_B_v2.jpg	https://raw.githubusercontent.com/SWTCG/SWTCG-LACKEY/refs/heads/TMR/starwars/sets/setimages/LEG/LEG051_Karness_Muur_s_Talisman_B_v2.jpg
 LEG/LEG052_Karness_s_Spirit_B.jpg	https://raw.githubusercontent.com/SWTCG/SWTCG-LACKEY/refs/heads/TMR/starwars/sets/setimages/LEG/LEG052_Karness_s_Spirit_B.jpg
 LEG/LEG053_Kol_Skywalker_A.jpg	https://raw.githubusercontent.com/SWTCG/SWTCG-LACKEY/refs/heads/TMR/starwars/sets/setimages/LEG/LEG053_Kol_Skywalker_A.jpg
 LEG/LEG054_Kol_Skywalker_s_Lightsaber_A.jpg	https://raw.githubusercontent.com/SWTCG/SWTCG-LACKEY/refs/heads/TMR/starwars/sets/setimages/LEG/LEG054_Kol_Skywalker_s_Lightsaber_A.jpg
@@ -5651,7 +5651,7 @@ LEG/LEG099_War_Hammer_A.jpg	https://raw.githubusercontent.com/SWTCG/SWTCG-LACKEY
 LEG/LEG100_Wolf_Sazen_A.jpg	https://raw.githubusercontent.com/SWTCG/SWTCG-LACKEY/refs/heads/TMR/starwars/sets/setimages/LEG/LEG100_Wolf_Sazen_A.jpg
 LEG/LEG101_501st_Legion_H.jpg	https://raw.githubusercontent.com/SWTCG/SWTCG-LACKEY/refs/heads/TMR/starwars/sets/setimages/LEG/LEG101_501st_Legion_H.jpg
 LEG/LEG102_Ackley_Battle_Fortress.jpg	https://raw.githubusercontent.com/SWTCG/SWTCG-LACKEY/refs/heads/TMR/starwars/sets/setimages/LEG/LEG102_Ackley_Battle_Fortress.jpg
-LEG/LEG103_Admiral_Gar_Stazi_B.jpg	https://raw.githubusercontent.com/SWTCG/SWTCG-LACKEY/refs/heads/TMR/starwars/sets/setimages/LEG/LEG103_Admiral_Gar_Stazi_B.jpg
+LEG/LEG103_Admiral_Gar_Stazi_B_v2.jpg	https://raw.githubusercontent.com/SWTCG/SWTCG-LACKEY/refs/heads/TMR/starwars/sets/setimages/LEG/LEG103_Admiral_Gar_Stazi_B_v2.jpg
 LEG/LEG104_Agamar_Meeting_Grounds_v2.jpg	https://raw.githubusercontent.com/SWTCG/SWTCG-LACKEY/refs/heads/TMR/starwars/sets/setimages/LEG/LEG104_Agamar_Meeting_Grounds_v2.jpg
 LEG/LEG105_All_Terrain_Armored_Heavy_Transport.jpg	https://raw.githubusercontent.com/SWTCG/SWTCG-LACKEY/refs/heads/TMR/starwars/sets/setimages/LEG/LEG105_All_Terrain_Armored_Heavy_Transport.jpg
 LEG/LEG106_Alliance_B.jpg	https://raw.githubusercontent.com/SWTCG/SWTCG-LACKEY/refs/heads/TMR/starwars/sets/setimages/LEG/LEG106_Alliance_B.jpg
@@ -5679,7 +5679,7 @@ LEG/LEG127_Darth_Malavel_A.jpg	https://raw.githubusercontent.com/SWTCG/SWTCG-LAC
 LEG/LEG128_Darth_Nihl_B.jpg	https://raw.githubusercontent.com/SWTCG/SWTCG-LACKEY/refs/heads/TMR/starwars/sets/setimages/LEG/LEG128_Darth_Nihl_B.jpg
 LEG/LEG129_Darth_Rauder_A.jpg	https://raw.githubusercontent.com/SWTCG/SWTCG-LACKEY/refs/heads/TMR/starwars/sets/setimages/LEG/LEG129_Darth_Rauder_A.jpg
 LEG/LEG130_Darth_Stryfe_B.jpg	https://raw.githubusercontent.com/SWTCG/SWTCG-LACKEY/refs/heads/TMR/starwars/sets/setimages/LEG/LEG130_Darth_Stryfe_B.jpg
-LEG/LEG131_Darth_Talon_C.jpg	https://raw.githubusercontent.com/SWTCG/SWTCG-LACKEY/refs/heads/TMR/starwars/sets/setimages/LEG/LEG131_Darth_Talon_C.jpg
+LEG/LEG131_Darth_Talon_C_v2.jpg	https://raw.githubusercontent.com/SWTCG/SWTCG-LACKEY/refs/heads/TMR/starwars/sets/setimages/LEG/LEG131_Darth_Talon_C_v2.jpg
 LEG/LEG132_Darth_Wyyrlok_III_B.jpg	https://raw.githubusercontent.com/SWTCG/SWTCG-LACKEY/refs/heads/TMR/starwars/sets/setimages/LEG/LEG132_Darth_Wyyrlok_III_B.jpg
 LEG/LEG133_Deliah_Blue_C.jpg	https://raw.githubusercontent.com/SWTCG/SWTCG-LACKEY/refs/heads/TMR/starwars/sets/setimages/LEG/LEG133_Deliah_Blue_C.jpg
 LEG/LEG134_Devastation_of_Da_Soocha.jpg	https://raw.githubusercontent.com/SWTCG/SWTCG-LACKEY/refs/heads/TMR/starwars/sets/setimages/LEG/LEG134_Devastation_of_Da_Soocha.jpg
@@ -5692,9 +5692,9 @@ LEG/LEG140_Fionah_Ti_A.jpg	https://raw.githubusercontent.com/SWTCG/SWTCG-LACKEY/
 LEG/LEG141_Ganner_Krieg_C.jpg	https://raw.githubusercontent.com/SWTCG/SWTCG-LACKEY/refs/heads/TMR/starwars/sets/setimages/LEG/LEG141_Ganner_Krieg_C.jpg
 LEG/LEG142_General_Oron_Jaeger_A.jpg	https://raw.githubusercontent.com/SWTCG/SWTCG-LACKEY/refs/heads/TMR/starwars/sets/setimages/LEG/LEG142_General_Oron_Jaeger_A.jpg
 LEG/LEG143_Grinning_Liar_A.jpg	https://raw.githubusercontent.com/SWTCG/SWTCG-LACKEY/refs/heads/TMR/starwars/sets/setimages/LEG/LEG143_Grinning_Liar_A.jpg
-LEG/LEG144_Gunner_Yage_A.jpg	https://raw.githubusercontent.com/SWTCG/SWTCG-LACKEY/refs/heads/TMR/starwars/sets/setimages/LEG/LEG144_Gunner_Yage_A.jpg
+LEG/LEG144_Gunner_Yage_A_v2.jpg	https://raw.githubusercontent.com/SWTCG/SWTCG-LACKEY/refs/heads/TMR/starwars/sets/setimages/LEG/LEG144_Gunner_Yage_A_v2.jpg
 LEG/LEG145_Hidden_Temple_Fleet.jpg	https://raw.githubusercontent.com/SWTCG/SWTCG-LACKEY/refs/heads/TMR/starwars/sets/setimages/LEG/LEG145_Hidden_Temple_Fleet.jpg
-LEG/LEG146_Hogrum_Chalk_A.jpg	https://raw.githubusercontent.com/SWTCG/SWTCG-LACKEY/refs/heads/TMR/starwars/sets/setimages/LEG/LEG146_Hogrum_Chalk_A.jpg
+LEG/LEG146_Hogrum_Chalk_A_v2.jpg	https://raw.githubusercontent.com/SWTCG/SWTCG-LACKEY/refs/heads/TMR/starwars/sets/setimages/LEG/LEG146_Hogrum_Chalk_A_v2.jpg
 LEG/LEG147_Hondo_Karr_B.jpg	https://raw.githubusercontent.com/SWTCG/SWTCG-LACKEY/refs/heads/TMR/starwars/sets/setimages/LEG/LEG147_Hondo_Karr_B.jpg
 LEG/LEG148_Hosk_Trey_lis_A.jpg	https://raw.githubusercontent.com/SWTCG/SWTCG-LACKEY/refs/heads/TMR/starwars/sets/setimages/LEG/LEG148_Hosk_Trey_lis_A.jpg
 LEG/LEG149_Imperial_Knight_Order.jpg	https://raw.githubusercontent.com/SWTCG/SWTCG-LACKEY/refs/heads/TMR/starwars/sets/setimages/LEG/LEG149_Imperial_Knight_Order.jpg
@@ -5714,7 +5714,7 @@ LEG/LEG162_Moff_Council_A.jpg	https://raw.githubusercontent.com/SWTCG/SWTCG-LACK
 LEG/LEG163_Moff_Konrad_Rus_A.jpg	https://raw.githubusercontent.com/SWTCG/SWTCG-LACKEY/refs/heads/TMR/starwars/sets/setimages/LEG/LEG163_Moff_Konrad_Rus_A.jpg
 LEG/LEG164_Moff_Rulf_Yage_A.jpg	https://raw.githubusercontent.com/SWTCG/SWTCG-LACKEY/refs/heads/TMR/starwars/sets/setimages/LEG/LEG164_Moff_Rulf_Yage_A.jpg
 LEG/LEG165_Mohrgan_Fel_A.jpg	https://raw.githubusercontent.com/SWTCG/SWTCG-LACKEY/refs/heads/TMR/starwars/sets/setimages/LEG/LEG165_Mohrgan_Fel_A.jpg
-LEG/LEG166_Mon_Calamari_Evacuation_Fleet.jpg	https://raw.githubusercontent.com/SWTCG/SWTCG-LACKEY/refs/heads/TMR/starwars/sets/setimages/LEG/LEG166_Mon_Calamari_Evacuation_Fleet.jpg
+LEG/LEG166_Mon_Calamari_Evacuation_Fleet_v2.jpg	https://raw.githubusercontent.com/SWTCG/SWTCG-LACKEY/refs/heads/TMR/starwars/sets/setimages/LEG/LEG166_Mon_Calamari_Evacuation_Fleet_v2.jpg
 LEG/LEG167_Morrigan_Corde_A.jpg	https://raw.githubusercontent.com/SWTCG/SWTCG-LACKEY/refs/heads/TMR/starwars/sets/setimages/LEG/LEG167_Morrigan_Corde_A.jpg
 LEG/LEG168_Mynock_E.jpg	https://raw.githubusercontent.com/SWTCG/SWTCG-LACKEY/refs/heads/TMR/starwars/sets/setimages/LEG/LEG168_Mynock_E.jpg
 LEG/LEG169_Nat_Skywalker_A.jpg	https://raw.githubusercontent.com/SWTCG/SWTCG-LACKEY/refs/heads/TMR/starwars/sets/setimages/LEG/LEG169_Nat_Skywalker_A.jpg
@@ -5816,7 +5816,7 @@ LEG/LEG264_Pellaeon_Gardens_Meditation.jpg	https://raw.githubusercontent.com/SWT
 LEG/LEG265_Ravenous_Acklay.jpg	https://raw.githubusercontent.com/SWTCG/SWTCG-LACKEY/refs/heads/TMR/starwars/sets/setimages/LEG/LEG265_Ravenous_Acklay.jpg
 LEG/LEG266_Rogue_Crossfire.jpg	https://raw.githubusercontent.com/SWTCG/SWTCG-LACKEY/refs/heads/TMR/starwars/sets/setimages/LEG/LEG266_Rogue_Crossfire.jpg
 LEG/LEG267_Rogue_Squadron_H.jpg	https://raw.githubusercontent.com/SWTCG/SWTCG-LACKEY/refs/heads/TMR/starwars/sets/setimages/LEG/LEG267_Rogue_Squadron_H.jpg
-LEG/LEG268_Rogue_Squadron_Pilot.jpg	https://raw.githubusercontent.com/SWTCG/SWTCG-LACKEY/refs/heads/TMR/starwars/sets/setimages/LEG/LEG268_Rogue_Squadron_Pilot.jpg
+LEG/LEG268_Rogue_Squadron_Pilot_v2.jpg	https://raw.githubusercontent.com/SWTCG/SWTCG-LACKEY/refs/heads/TMR/starwars/sets/setimages/LEG/LEG268_Rogue_Squadron_Pilot_v2.jpg
 LEG/LEG269_Sabertooth_class_Assault_Rescue.jpg	https://raw.githubusercontent.com/SWTCG/SWTCG-LACKEY/refs/heads/TMR/starwars/sets/setimages/LEG/LEG269_Sabertooth_class_Assault_Rescue.jpg
 LEG/LEG270_Scramble_the_Garrison.jpg	https://raw.githubusercontent.com/SWTCG/SWTCG-LACKEY/refs/heads/TMR/starwars/sets/setimages/LEG/LEG270_Scramble_the_Garrison.jpg
 LEG/LEG271_Seatrooper.jpg	https://raw.githubusercontent.com/SWTCG/SWTCG-LACKEY/refs/heads/TMR/starwars/sets/setimages/LEG/LEG271_Seatrooper.jpg
@@ -5835,7 +5835,7 @@ LEG/LEG283_Sith_Clawcraft_Squadron.jpg	https://raw.githubusercontent.com/SWTCG/S
 LEG/LEG284_Sith_Fury_Pilots.jpg	https://raw.githubusercontent.com/SWTCG/SWTCG-LACKEY/refs/heads/TMR/starwars/sets/setimages/LEG/LEG284_Sith_Fury_Pilots.jpg
 LEG/LEG285_Sith_Kybuck_Speeder.jpg	https://raw.githubusercontent.com/SWTCG/SWTCG-LACKEY/refs/heads/TMR/starwars/sets/setimages/LEG/LEG285_Sith_Kybuck_Speeder.jpg
 LEG/LEG286_Sith_Tattoos.jpg	https://raw.githubusercontent.com/SWTCG/SWTCG-LACKEY/refs/heads/TMR/starwars/sets/setimages/LEG/LEG286_Sith_Tattoos.jpg
-LEG/LEG287_Sith_Trooper_Pilot.jpg	https://raw.githubusercontent.com/SWTCG/SWTCG-LACKEY/refs/heads/TMR/starwars/sets/setimages/LEG/LEG287_Sith_Trooper_Pilot.jpg
+LEG/LEG287_Sith_Trooper_Pilot_v2.jpg	https://raw.githubusercontent.com/SWTCG/SWTCG-LACKEY/refs/heads/TMR/starwars/sets/setimages/LEG/LEG287_Sith_Trooper_Pilot_v2.jpg
 LEG/LEG288_Skull_Squadron_C.jpg	https://raw.githubusercontent.com/SWTCG/SWTCG-LACKEY/refs/heads/TMR/starwars/sets/setimages/LEG/LEG288_Skull_Squadron_C.jpg
 LEG/LEG289_Skull_Squadron_Pilot.jpg	https://raw.githubusercontent.com/SWTCG/SWTCG-LACKEY/refs/heads/TMR/starwars/sets/setimages/LEG/LEG289_Skull_Squadron_Pilot.jpg
 LEG/LEG290_Squadron_Quad_Victor.jpg	https://raw.githubusercontent.com/SWTCG/SWTCG-LACKEY/refs/heads/TMR/starwars/sets/setimages/LEG/LEG290_Squadron_Quad_Victor.jpg
@@ -6512,7 +6512,7 @@ RO/RO066_Baze_Malbus_B.jpg	https://raw.githubusercontent.com/SWTCG/SWTCG-LACKEY/
 RO/RO067_Baze_Malbus_s_Heavy_Repeater_Cannon_A.jpg	https://raw.githubusercontent.com/SWTCG/SWTCG-LACKEY/refs/heads/TMR/starwars/sets/setimages/RO/RO067_Baze_Malbus_s_Heavy_Repeater_Cannon_A.jpg	
 RO/RO068_Bodhi_Rook_A.jpg	https://raw.githubusercontent.com/SWTCG/SWTCG-LACKEY/refs/heads/TMR/starwars/sets/setimages/RO/RO068_Bodhi_Rook_A.jpg	
 RO/RO069_Captain_Cassian_Andor_B.jpg	https://raw.githubusercontent.com/SWTCG/SWTCG-LACKEY/refs/heads/TMR/starwars/sets/setimages/RO/RO069_Captain_Cassian_Andor_B.jpg	
-RO/RO070_Captain_Kado_Oquone.jpg	https://raw.githubusercontent.com/SWTCG/SWTCG-LACKEY/refs/heads/TMR/starwars/sets/setimages/RO/RO070_Captain_Kado_Oquone.jpg	
+RO/RO070_Captain_Kado_Oquone_v2.jpg	https://raw.githubusercontent.com/SWTCG/SWTCG-LACKEY/refs/heads/TMR/starwars/sets/setimages/RO/RO070_Captain_Kado_Oquone_v2.jpg	
 RO/RO071_Chirrut_Imwe_B.jpg	https://raw.githubusercontent.com/SWTCG/SWTCG-LACKEY/refs/heads/TMR/starwars/sets/setimages/RO/RO071_Chirrut_Imwe_B.jpg	
 RO/RO072_Chirrut_Imwe_s_Lightbow_Bowcaster_A.jpg	https://raw.githubusercontent.com/SWTCG/SWTCG-LACKEY/refs/heads/TMR/starwars/sets/setimages/RO/RO072_Chirrut_Imwe_s_Lightbow_Bowcaster_A.jpg	
 RO/RO073_Corporal_Bistan_A.jpg	https://raw.githubusercontent.com/SWTCG/SWTCG-LACKEY/refs/heads/TMR/starwars/sets/setimages/RO/RO073_Corporal_Bistan_A.jpg	
@@ -7146,7 +7146,7 @@ RS/RSpromo_Verpine_Tech.jpg	https://raw.githubusercontent.com/SWTCG/SWTCG-LACKEY
 RS/RSsub_Elite_Commando_Squad.jpg	https://raw.githubusercontent.com/SWTCG/SWTCG-LACKEY/refs/heads/TMR/starwars/sets/setimages/RS/RSsub_Elite_Commando_Squad.jpg	
 RS/RSsub_Elite_Hunting_Party.jpg	https://raw.githubusercontent.com/SWTCG/SWTCG-LACKEY/refs/heads/TMR/starwars/sets/setimages/RS/RSsub_Elite_Hunting_Party.jpg	
 RS/RSsub_Imperial_Clone.jpg	https://raw.githubusercontent.com/SWTCG/SWTCG-LACKEY/refs/heads/TMR/starwars/sets/setimages/RS/RSsub_Imperial_Clone.jpg	
-RS/RSsub_Malrev_TIE_Squadron.jpg	https://raw.githubusercontent.com/SWTCG/SWTCG-LACKEY/refs/heads/TMR/starwars/sets/setimages/RS/RSsub_Malrev_TIE_Squadron.jpg	
+RS/RSsub_Malrev_TIE_Squadron_v2.jpg	https://raw.githubusercontent.com/SWTCG/SWTCG-LACKEY/refs/heads/TMR/starwars/sets/setimages/RS/RSsub_Malrev_TIE_Squadron_v2.jpg	
 RS/RSsub_New_Republic_Heroes.jpg	https://raw.githubusercontent.com/SWTCG/SWTCG-LACKEY/refs/heads/TMR/starwars/sets/setimages/RS/RSsub_New_Republic_Heroes.jpg	
 RS/RSsub_Raptor_Trooper_Squad.jpg	https://raw.githubusercontent.com/SWTCG/SWTCG-LACKEY/refs/heads/TMR/starwars/sets/setimages/RS/RSsub_Raptor_Trooper_Squad.jpg	
 RS/RSsub_Stormtrooper_Team.jpg	https://raw.githubusercontent.com/SWTCG/SWTCG-LACKEY/refs/heads/TMR/starwars/sets/setimages/RS/RSsub_Stormtrooper_Team.jpg	
@@ -7345,7 +7345,7 @@ SBS/SBS093_Han_Solo_V.jpg	https://raw.githubusercontent.com/SWTCG/SWTCG-LACKEY/r
 SBS/SBS094_Hapes_System.jpg	https://raw.githubusercontent.com/SWTCG/SWTCG-LACKEY/refs/heads/TMR/starwars/sets/setimages/SBS/SBS094_Hapes_System.jpg	
 SBS/SBS095_Isolder_A.jpg	https://raw.githubusercontent.com/SWTCG/SWTCG-LACKEY/refs/heads/TMR/starwars/sets/setimages/SBS/SBS095_Isolder_A.jpg	
 SBS/SBS096_Jedi_Focus.jpg	https://raw.githubusercontent.com/SWTCG/SWTCG-LACKEY/refs/heads/TMR/starwars/sets/setimages/SBS/SBS096_Jedi_Focus.jpg	
-SBS/SBS097_Kell_Tainer_A.jpg	https://raw.githubusercontent.com/SWTCG/SWTCG-LACKEY/refs/heads/TMR/starwars/sets/setimages/SBS/SBS097_Kell_Tainer_A.jpg	
+SBS/SBS097_Kell_Tainer_A_v2.jpg	https://raw.githubusercontent.com/SWTCG/SWTCG-LACKEY/refs/heads/TMR/starwars/sets/setimages/SBS/SBS097_Kell_Tainer_A_v2.jpg	
 SBS/SBS098_Khalee_Lah_A.jpg	https://raw.githubusercontent.com/SWTCG/SWTCG-LACKEY/refs/heads/TMR/starwars/sets/setimages/SBS/SBS098_Khalee_Lah_A.jpg	
 SBS/SBS099_Klin_Fa_Gi_A.jpg	https://raw.githubusercontent.com/SWTCG/SWTCG-LACKEY/refs/heads/TMR/starwars/sets/setimages/SBS/SBS099_Klin_Fa_Gi_A.jpg	
 SBS/SBS100_Kyp_s_Dozen_B.jpg	https://raw.githubusercontent.com/SWTCG/SWTCG-LACKEY/refs/heads/TMR/starwars/sets/setimages/SBS/SBS100_Kyp_s_Dozen_B.jpg	
@@ -7757,7 +7757,7 @@ SOR/SOR001_Ahsoka_Tano_I.jpg	https://raw.githubusercontent.com/SWTCG/SWTCG-LACKE
 SOR/SOR002_Alexsandr_Kallus_A.jpg	https://raw.githubusercontent.com/SWTCG/SWTCG-LACKEY/refs/heads/TMR/starwars/sets/setimages/SOR/SOR002_Alexsandr_Kallus_A.jpg	
 SOR/SOR003_Call_to_Action.jpg	https://raw.githubusercontent.com/SWTCG/SWTCG-LACKEY/refs/heads/TMR/starwars/sets/setimages/SOR/SOR003_Call_to_Action.jpg	
 SOR/SOR004_Captain_Rex_D.jpg	https://raw.githubusercontent.com/SWTCG/SWTCG-LACKEY/refs/heads/TMR/starwars/sets/setimages/SOR/SOR004_Captain_Rex_D.jpg	
-SOR/SOR005_Chopper_Base.jpg	https://raw.githubusercontent.com/SWTCG/SWTCG-LACKEY/refs/heads/TMR/starwars/sets/setimages/SOR/SOR005_Chopper_Base.jpg	
+SOR/SOR005_Chopper_Base_v2.jpg	https://raw.githubusercontent.com/SWTCG/SWTCG-LACKEY/refs/heads/TMR/starwars/sets/setimages/SOR/SOR005_Chopper_Base_v2.jpg	
 SOR/SOR006_Commander_Jun_Sato.jpg	https://raw.githubusercontent.com/SWTCG/SWTCG-LACKEY/refs/heads/TMR/starwars/sets/setimages/SOR/SOR006_Commander_Jun_Sato.jpg	
 SOR/SOR007_Darth_Vader_C2.jpg	https://raw.githubusercontent.com/SWTCG/SWTCG-LACKEY/refs/heads/TMR/starwars/sets/setimages/SOR/SOR007_Darth_Vader_C2.jpg	
 SOR/SOR008_Deflector_Shield_Generator.jpg	https://raw.githubusercontent.com/SWTCG/SWTCG-LACKEY/refs/heads/TMR/starwars/sets/setimages/SOR/SOR008_Deflector_Shield_Generator.jpg	
@@ -8724,7 +8724,7 @@ TDT/TDT147_Imperial_Surrender.jpg	https://raw.githubusercontent.com/SWTCG/SWTCG-
 TDT/TDT148_Iron_Eclipse.jpg	https://raw.githubusercontent.com/SWTCG/SWTCG-LACKEY/refs/heads/TMR/starwars/sets/setimages/TDT/TDT148_Iron_Eclipse.jpg	
 TDT/TDT149_Jahan_Cross_B.jpg	https://raw.githubusercontent.com/SWTCG/SWTCG-LACKEY/refs/heads/TMR/starwars/sets/setimages/TDT/TDT149_Jahan_Cross_B.jpg	
 TDT/TDT150_Jedi_Extermination.jpg	https://raw.githubusercontent.com/SWTCG/SWTCG-LACKEY/refs/heads/TMR/starwars/sets/setimages/TDT/TDT150_Jedi_Extermination.jpg	
-TDT/TDT151_Jedi_Insurgent.jpg	https://raw.githubusercontent.com/SWTCG/SWTCG-LACKEY/refs/heads/TMR/starwars/sets/setimages/TDT/TDT151_Jedi_Insurgent.jpg	
+TDT/TDT151_Jedi_Insurgent_v2.jpg	https://raw.githubusercontent.com/SWTCG/SWTCG-LACKEY/refs/heads/TMR/starwars/sets/setimages/TDT/TDT151_Jedi_Insurgent_v2.jpg	
 TDT/TDT152_Junk_Temple.jpg	https://raw.githubusercontent.com/SWTCG/SWTCG-LACKEY/refs/heads/TMR/starwars/sets/setimages/TDT/TDT152_Junk_Temple.jpg	
 TDT/TDT153_Kashyyyk_Skyhook.jpg	https://raw.githubusercontent.com/SWTCG/SWTCG-LACKEY/refs/heads/TMR/starwars/sets/setimages/TDT/TDT153_Kashyyyk_Skyhook.jpg	
 TDT/TDT154_Kyle_Katarn_s_Bryar_Pistol_A.jpg	https://raw.githubusercontent.com/SWTCG/SWTCG-LACKEY/refs/heads/TMR/starwars/sets/setimages/TDT/TDT154_Kyle_Katarn_s_Bryar_Pistol_A.jpg	
@@ -9236,7 +9236,7 @@ TLJ/TLJ053_Snoke_D.jpg	https://raw.githubusercontent.com/SWTCG/SWTCG-LACKEY/refs
 TLJ/TLJ054_Snoke_E.jpg	https://raw.githubusercontent.com/SWTCG/SWTCG-LACKEY/refs/heads/TMR/starwars/sets/setimages/TLJ/TLJ054_Snoke_E.jpg	
 TLJ/TLJ055_Snoke_s_Praetorian_Guard_A.jpg	https://raw.githubusercontent.com/SWTCG/SWTCG-LACKEY/refs/heads/TMR/starwars/sets/setimages/TLJ/TLJ055_Snoke_s_Praetorian_Guard_A.jpg	
 TLJ/TLJ056_Snoke_s_Praetorian_Guard_B.jpg	https://raw.githubusercontent.com/SWTCG/SWTCG-LACKEY/refs/heads/TMR/starwars/sets/setimages/TLJ/TLJ056_Snoke_s_Praetorian_Guard_B.jpg	
-TLJ/TLJ057_Supremacy_A.jpg	https://raw.githubusercontent.com/SWTCG/SWTCG-LACKEY/refs/heads/TMR/starwars/sets/setimages/TLJ/TLJ057_Supremacy_A.jpg	
+TLJ/TLJ057_Supremacy_A_v2.jpg	https://raw.githubusercontent.com/SWTCG/SWTCG-LACKEY/refs/heads/TMR/starwars/sets/setimages/TLJ/TLJ057_Supremacy_A_v2.jpg	
 TLJ/TLJ058_Supremacy_B.jpg	https://raw.githubusercontent.com/SWTCG/SWTCG-LACKEY/refs/heads/TMR/starwars/sets/setimages/TLJ/TLJ058_Supremacy_B.jpg	
 TLJ/TLJ059_Supremacy_Battle_Group_A.jpg	https://raw.githubusercontent.com/SWTCG/SWTCG-LACKEY/refs/heads/TMR/starwars/sets/setimages/TLJ/TLJ059_Supremacy_Battle_Group_A.jpg	
 TLJ/TLJ060_Supreme_Leadership.jpg	https://raw.githubusercontent.com/SWTCG/SWTCG-LACKEY/refs/heads/TMR/starwars/sets/setimages/TLJ/TLJ060_Supreme_Leadership.jpg	
@@ -9616,7 +9616,7 @@ TM/TM193_Klatooinian_Camp.jpg	https://raw.githubusercontent.com/SWTCG/SWTCG-LACK
 TM/TM194_Klatooinian_Pirate.jpg	https://raw.githubusercontent.com/SWTCG/SWTCG-LACKEY/refs/heads/TMR/starwars/sets/setimages/TM/TM194_Klatooinian_Pirate.jpg	
 TM/TM195_Klatooinian_Raiders.jpg	https://raw.githubusercontent.com/SWTCG/SWTCG-LACKEY/refs/heads/TMR/starwars/sets/setimages/TM/TM195_Klatooinian_Raiders.jpg	
 TM/TM196_Krill_Harvesting.jpg	https://raw.githubusercontent.com/SWTCG/SWTCG-LACKEY/refs/heads/TMR/starwars/sets/setimages/TM/TM196_Krill_Harvesting.jpg	
-TM/TM197_Kubaz_Ferryman.jpg	https://raw.githubusercontent.com/SWTCG/SWTCG-LACKEY/refs/heads/TMR/starwars/sets/setimages/TM/TM197_Kubaz_Ferryman.jpg	
+TM/TM197_Kubaz_Ferryman_v2.jpg	https://raw.githubusercontent.com/SWTCG/SWTCG-LACKEY/refs/heads/TMR/starwars/sets/setimages/TM/TM197_Kubaz_Ferryman_v2.jpg	
 TM/TM198_Kuiil_D.jpg	https://raw.githubusercontent.com/SWTCG/SWTCG-LACKEY/refs/heads/TMR/starwars/sets/setimages/TM/TM198_Kuiil_D.jpg	
 TM/TM199_Kuiil_s_Blurrg_B.jpg	https://raw.githubusercontent.com/SWTCG/SWTCG-LACKEY/refs/heads/TMR/starwars/sets/setimages/TM/TM199_Kuiil_s_Blurrg_B.jpg	
 TM/TM200_Lava_River_Ferry.jpg	https://raw.githubusercontent.com/SWTCG/SWTCG-LACKEY/refs/heads/TMR/starwars/sets/setimages/TM/TM200_Lava_River_Ferry.jpg	
@@ -10000,7 +10000,7 @@ TMW/TMW119_Reactor_Control_Station.jpg	https://raw.githubusercontent.com/SWTCG/S
 TMW/TMW120_Recognizable_Face.jpg	https://raw.githubusercontent.com/SWTCG/SWTCG-LACKEY/refs/heads/TMR/starwars/sets/setimages/TMW/TMW120_Recognizable_Face.jpg	
 TMW/TMW121_Remnant_Captain.jpg	https://raw.githubusercontent.com/SWTCG/SWTCG-LACKEY/refs/heads/TMR/starwars/sets/setimages/TMW/TMW121_Remnant_Captain.jpg	
 TMW/TMW122_Remnant_Deck_Officer.jpg	https://raw.githubusercontent.com/SWTCG/SWTCG-LACKEY/refs/heads/TMR/starwars/sets/setimages/TMW/TMW122_Remnant_Deck_Officer.jpg	
-TMW/TMW123_Remnant_Freighter_Pilot.jpg	https://raw.githubusercontent.com/SWTCG/SWTCG-LACKEY/refs/heads/TMR/starwars/sets/setimages/TMW/TMW123_Remnant_Freighter_Pilot.jpg	
+TMW/TMW123_Remnant_Freighter_Pilot_v2.jpg	https://raw.githubusercontent.com/SWTCG/SWTCG-LACKEY/refs/heads/TMR/starwars/sets/setimages/TMW/TMW123_Remnant_Freighter_Pilot_v2.jpg	
 TMW/TMW124_Rhydonium_Shipment.jpg	https://raw.githubusercontent.com/SWTCG/SWTCG-LACKEY/refs/heads/TMR/starwars/sets/setimages/TMW/TMW124_Rhydonium_Shipment.jpg	
 TMW/TMW125_Searching_For_His_People.jpg	https://raw.githubusercontent.com/SWTCG/SWTCG-LACKEY/refs/heads/TMR/starwars/sets/setimages/TMW/TMW125_Searching_For_His_People.jpg	
 TMW/TMW126_Situational_Sensors.jpg	https://raw.githubusercontent.com/SWTCG/SWTCG-LACKEY/refs/heads/TMR/starwars/sets/setimages/TMW/TMW126_Situational_Sensors.jpg	
@@ -10142,7 +10142,7 @@ TOR/TOR020_Mandalore_the_Lesser_A.jpg	https://raw.githubusercontent.com/SWTCG/SW
 TOR/TOR021_Mandalore_the_Vindicated_A.jpg	https://raw.githubusercontent.com/SWTCG/SWTCG-LACKEY/refs/heads/TMR/starwars/sets/setimages/TOR/TOR021_Mandalore_the_Vindicated_A.jpg	
 TOR/TOR022_Mandalorian_Blockade.jpg	https://raw.githubusercontent.com/SWTCG/SWTCG-LACKEY/refs/heads/TMR/starwars/sets/setimages/TOR/TOR022_Mandalorian_Blockade.jpg	
 TOR/TOR023_Nico_Okarr_A.jpg	https://raw.githubusercontent.com/SWTCG/SWTCG-LACKEY/refs/heads/TMR/starwars/sets/setimages/TOR/TOR023_Nico_Okarr_A.jpg	
-TOR/TOR024_Political_Unrest.jpg	https://raw.githubusercontent.com/SWTCG/SWTCG-LACKEY/refs/heads/TMR/starwars/sets/setimages/TOR/TOR024_Political_Unrest.jpg	
+TOR/TOR024_Political_Unrest_v2.jpg	https://raw.githubusercontent.com/SWTCG/SWTCG-LACKEY/refs/heads/TMR/starwars/sets/setimages/TOR/TOR024_Political_Unrest_v2.jpg	
 TOR/TOR025_Resource_Shortage.jpg	https://raw.githubusercontent.com/SWTCG/SWTCG-LACKEY/refs/heads/TMR/starwars/sets/setimages/TOR/TOR025_Resource_Shortage.jpg	
 TOR/TOR026_Revan_B.jpg	https://raw.githubusercontent.com/SWTCG/SWTCG-LACKEY/refs/heads/TMR/starwars/sets/setimages/TOR/TOR026_Revan_B.jpg	
 TOR/TOR027_Revan_C.jpg	https://raw.githubusercontent.com/SWTCG/SWTCG-LACKEY/refs/heads/TMR/starwars/sets/setimages/TOR/TOR027_Revan_C.jpg	
@@ -10563,7 +10563,7 @@ TUF/TUF056_Jacen_Solo_E.jpg	https://raw.githubusercontent.com/SWTCG/SWTCG-LACKEY
 TUF/TUF057_Jaina_Solo_E.jpg	https://raw.githubusercontent.com/SWTCG/SWTCG-LACKEY/refs/heads/TMR/starwars/sets/setimages/TUF/TUF057_Jaina_Solo_E.jpg	
 TUF/TUF058_Jakan_A.jpg	https://raw.githubusercontent.com/SWTCG/SWTCG-LACKEY/refs/heads/TMR/starwars/sets/setimages/TUF/TUF058_Jakan_A.jpg	
 TUF/TUF059_Jan_Ors_C.jpg	https://raw.githubusercontent.com/SWTCG/SWTCG-LACKEY/refs/heads/TMR/starwars/sets/setimages/TUF/TUF059_Jan_Ors_C.jpg	
-TUF/TUF060_Jeedai_Heresy.jpg	https://raw.githubusercontent.com/SWTCG/SWTCG-LACKEY/refs/heads/TMR/starwars/sets/setimages/TUF/TUF060_Jeedai_Heresy.jpg	
+TUF/TUF060_Jeedai_Heresy_v2.jpg	https://raw.githubusercontent.com/SWTCG/SWTCG-LACKEY/refs/heads/TMR/starwars/sets/setimages/TUF/TUF060_Jeedai_Heresy_v2.jpg	
 TUF/TUF061_Katarn_Commandos.jpg	https://raw.githubusercontent.com/SWTCG/SWTCG-LACKEY/refs/heads/TMR/starwars/sets/setimages/TUF/TUF061_Katarn_Commandos.jpg	
 TUF/TUF062_Kyle_Katarn_F.jpg	https://raw.githubusercontent.com/SWTCG/SWTCG-LACKEY/refs/heads/TMR/starwars/sets/setimages/TUF/TUF062_Kyle_Katarn_F.jpg	
 TUF/TUF063_Nom_Anor_F.jpg	https://raw.githubusercontent.com/SWTCG/SWTCG-LACKEY/refs/heads/TMR/starwars/sets/setimages/TUF/TUF063_Nom_Anor_F.jpg	
@@ -10889,7 +10889,7 @@ VDR/VDR012_Battle_Of_Vrogas_Vas.jpg	https://raw.githubusercontent.com/SWTCG/SWTC
 VDR/VDR013_Bounty_Hunter_Gang_K.jpg	https://raw.githubusercontent.com/SWTCG/SWTCG-LACKEY/refs/heads/TMR/starwars/sets/setimages/VDR/VDR013_Bounty_Hunter_Gang_K.jpg
 VDR/VDR014_Commodex_Tahn_A.jpg	https://raw.githubusercontent.com/SWTCG/SWTCG-LACKEY/refs/heads/TMR/starwars/sets/setimages/VDR/VDR014_Commodex_Tahn_A.jpg
 VDR/VDR015_Cylo_A.jpg	https://raw.githubusercontent.com/SWTCG/SWTCG-LACKEY/refs/heads/TMR/starwars/sets/setimages/VDR/VDR015_Cylo_A.jpg
-VDR/VDR016_Devastator_E.jpg	https://raw.githubusercontent.com/SWTCG/SWTCG-LACKEY/refs/heads/TMR/starwars/sets/setimages/VDR/VDR016_Devastator_E.jpg
+VDR/VDR016_Devastator_E_v2.jpg	https://raw.githubusercontent.com/SWTCG/SWTCG-LACKEY/refs/heads/TMR/starwars/sets/setimages/VDR/VDR016_Devastator_E_v2.jpg
 VDR/VDR017_Doctor_Aphra_D.jpg	https://raw.githubusercontent.com/SWTCG/SWTCG-LACKEY/refs/heads/TMR/starwars/sets/setimages/VDR/VDR017_Doctor_Aphra_D.jpg
 VDR/VDR018_Inspector_Thanoth_A.jpg	https://raw.githubusercontent.com/SWTCG/SWTCG-LACKEY/refs/heads/TMR/starwars/sets/setimages/VDR/VDR018_Inspector_Thanoth_A.jpg
 VDR/VDR019_Meditation_By_Force.jpg	https://raw.githubusercontent.com/SWTCG/SWTCG-LACKEY/refs/heads/TMR/starwars/sets/setimages/VDR/VDR019_Meditation_By_Force.jpg
@@ -11191,7 +11191,7 @@ VV2/VV2promo_Lola_A.jpg	https://raw.githubusercontent.com/SWTCG/SWTCG-LACKEY/ref
 VV2/VV2promo_Rugal_A.jpg	https://raw.githubusercontent.com/SWTCG/SWTCG-LACKEY/refs/heads/TMR/starwars/sets/setimages/VV2/VV2promo_Rugal_A.jpg
 VV2/VV2promo_Screecher_s_Reach_v2.jpg	https://raw.githubusercontent.com/SWTCG/SWTCG-LACKEY/refs/heads/TMR/starwars/sets/setimages/VV2/VV2promo_Screecher_s_Reach_v2.jpg
 VV2/VV2sub_E2_A.jpg	https://raw.githubusercontent.com/SWTCG/SWTCG-LACKEY/refs/heads/TMR/starwars/sets/setimages/VV2/VV2sub_E2_A.jpg
-VV2/VV2sub_Factory_Sentry_Squad.jpg	https://raw.githubusercontent.com/SWTCG/SWTCG-LACKEY/refs/heads/TMR/starwars/sets/setimages/VV2/VV2sub_Factory_Sentry_Squad.jpg
+VV2/VV2sub_Factory_Sentry_Squad_v2.jpg	https://raw.githubusercontent.com/SWTCG/SWTCG-LACKEY/refs/heads/TMR/starwars/sets/setimages/VV2/VV2sub_Factory_Sentry_Squad_v2.jpg
 VV2/VV2sub_Ghost_of_Screecher_s_Reach.jpg	https://raw.githubusercontent.com/SWTCG/SWTCG-LACKEY/refs/heads/TMR/starwars/sets/setimages/VV2/VV2sub_Ghost_of_Screecher_s_Reach.jpg
 VV2/VV2sub_Liberated_Prisoners.jpg	https://raw.githubusercontent.com/SWTCG/SWTCG-LACKEY/refs/heads/TMR/starwars/sets/setimages/VV2/VV2sub_Liberated_Prisoners.jpg
 VV2/VV2sub_Mounted_Jangori.jpg	https://raw.githubusercontent.com/SWTCG/SWTCG-LACKEY/refs/heads/TMR/starwars/sets/setimages/VV2/VV2sub_Mounted_Jangori.jpg	
@@ -11400,7 +11400,7 @@ YV/YVsub_Yuuzhan_Vong_Workers.jpg	https://raw.githubusercontent.com/SWTCG/SWTCG-
 15TH/15thpromo_Imperial_Knight.jpg	https://raw.githubusercontent.com/SWTCG/SWTCG-LACKEY/refs/heads/TMR/starwars/sets/setimages/15TH/15thpromo_Imperial_Knight.jpg	
 15TH/15thpromo_Redeem_the_Yuuzhan_Vong.jpg	https://raw.githubusercontent.com/SWTCG/SWTCG-LACKEY/refs/heads/TMR/starwars/sets/setimages/15TH/15thpromo_Redeem_the_Yuuzhan_Vong.jpg	
 15TH/15thpromo_Seduced_by_the_Dark_Side.jpg	https://raw.githubusercontent.com/SWTCG/SWTCG-LACKEY/refs/heads/TMR/starwars/sets/setimages/15TH/15thpromo_Seduced_by_the_Dark_Side.jpg	
-15TH/15thpromo_Skywalker_Legacy.jpg	https://raw.githubusercontent.com/SWTCG/SWTCG-LACKEY/refs/heads/TMR/starwars/sets/setimages/15TH/15thpromo_Skywalker_Legacy.jpg	
+15TH/15thpromo_Skywalker_Legacy_v2.jpg	https://raw.githubusercontent.com/SWTCG/SWTCG-LACKEY/refs/heads/TMR/starwars/sets/setimages/15TH/15thpromo_Skywalker_Legacy_v2.jpg	
 15TH/15thpromo_Slaughter_on_Ossus.jpg	https://raw.githubusercontent.com/SWTCG/SWTCG-LACKEY/refs/heads/TMR/starwars/sets/setimages/15TH/15thpromo_Slaughter_on_Ossus.jpg	
 15TH/15thpromo_Sword_of_the_Jedi.jpg	https://raw.githubusercontent.com/SWTCG/SWTCG-LACKEY/refs/heads/TMR/starwars/sets/setimages/15TH/15thpromo_Sword_of_the_Jedi.jpg	
 15TH/15thpromo_TIE_Predator.jpg	https://raw.githubusercontent.com/SWTCG/SWTCG-LACKEY/refs/heads/TMR/starwars/sets/setimages/15TH/15thpromo_TIE_Predator.jpg

@@ -187,7 +187,7 @@ Verpine Tech (Promo)	RS	RSpromo_Verpine_Tech	L	Character	Verpine New Republic Me
 Elite Commando Squad	RS	RSsub_Elite_Commando_Squad	L	Subordinate	Ground/Character - New Republic Soldier Squad		50	3	3	S			Accuracy 1 | Precision		NEW, LEG, COL5	
 Elite Hunting Party	RS	RSsub_Elite_Hunting_Party	D	Subordinate	Ground/Character - Imperial Stormtrooper Squad		50	3	3	S			Accuracy 1 | Precision		NEW, LEG, COL5	
 Imperial Clone	RS	RSsub_Imperial_Clone	D	Subordinate	Character - Imperial Clone Stormtrooper		50	3	3	S					NEW, LEG, COL5	
-Malrev TIE Squadron	RS	RSsub_Malrev_TIE_Squadron	D	Subordinate	Space - Imperial Squadron		50	3	2	S			When Cartariun would be discarded or retreated from any arena, return this unit to your supply.		NEW, LEG, COL5	
+Malrev TIE Squadron	RS	RSsub_Malrev_TIE_Squadron_v2	D	Subordinate	Space - Imperial Squadron		50	3	2	S			When Cartariun would be discarded or retreated from any arena, return this unit to your supply.		NEW, LEG, COL5	
 New Republic Heroes	RS	RSsub_New_Republic_Heroes	L	Subordinate	Ground/Character - New Republic Soldier Squad		50	2	3	S			Double Strike		NEW, LEG, COL5	
 Raptor Trooper Squad	RS	RSsub_Raptor_Trooper_Squad	D	Subordinate	Ground/Character - Imperial Bodyguard Squad		40	3	3	S			Armor | Pay 0 Force -> Intercept		NEW, LEG, COL5	
 Stormtrooper Team	RS	RSsub_Stormtrooper_Team	D	Subordinate	Ground - Imperial Stormtrooper Squad		50	3	3	S					NEW, LEG, COL5	

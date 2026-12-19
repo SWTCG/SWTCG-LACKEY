@@ -80,6 +80,8 @@ CLAUDE.md
 # Script output
 scripts/output.txt
 scripts/PSDs/
+scripts/CardExports/
+scripts/imageFixes.txt
 
 #sets experiment
 starwars/old_sets
