@@ -639,7 +639,7 @@ Crait First Order Vanguard	ALTA	ALTAsub_Crait_First_Order_Vanguard	D	Subordinate
 Crait Resistance Soldier	ALTA	ALTAsub_Crait_Resistance_Soldier	L	Subordinate	Character - Resistance Soldier		50	2	2	S			Lucky 1		EP789, RES, STAND, COL2	
 Curious Porg	ALTA	ALTAsub_Curious_Porg	N	Subordinate	Character - Porg Creature		20	1	1	S					EP789, RES, STAND, COL2	
 Damaged TIE Fighter	ALTA	ALTAsub_Damaged_TIE_Fighter	D	Subordinate	Space - Imperial Starfighter		40	1	1	S			Backfire 2		EP456, REB, STAND, COL2	
-Droid Scout STAP	ALTA	ALTAsub_Droid_Scout_STAP	D	Subordinate	Character - Trade Federation Droid Speeder		50	2	1	S			Accuracy 1		EP123, REP, CW, STAND, COL2	
+Droid Scout STAP	ALTA	ALTAsub_Droid_Scout_STAP_v2	D	Subordinate	Character - Trade Federation Droid Speeder		50	2	1	S			Accuracy 1		EP123, REP, CW, STAND, COL2	
 Droid Starfighter Escort	ALTA	ALTAsub_Droid_Starfighter_Escort	D	Subordinate	Space - Trade Federation Droid Starfighter		60	2	1	S			Pay 1 Force -> Intercept		EP123, REP, CW, STAND, COL2	
 Elite Super Battle Droid	ALTA	ALTAsub_Elite_Super_Battle_Droid	D	Subordinate	Character - Separatist Droid		50	2	2	S			Fury 2		EP123, REP, CW, STAND, COL2	
 Ewok Ambusher	ALTA	ALTAsub_Ewok_Ambusher	L	Subordinate	Character - Endor Ewok Warrior		40	2	2	S			Pay 0 Force -> Ambush 2		EP456, REB, STAND, COL2	
@@ -668,7 +668,7 @@ Proton Bombs	ALTA	ALTAsub_Proton_Bombs	L	Subordinate	Space/Ground - Resistance M
 Rebel B-wing	ALTA	ALTAsub_Rebel_B_Wing	L	Subordinate	Space - Rebel Starfighter		50	3	3	S			When the battle phase ends, return this unit to your supply.		EP456, REB, STAND, COL2	
 Relentless MagnaGuard	ALTA	ALTAsub_Relentless_Magnaguard	D	Subordinate	Ground/Character - IG Banking Clan Bodyguard Droid		40	2	2	S			Accuracy -1		EP123, REP, CW, STAND, COL2	
 Republic Squadron	ALTA	ALTAsub_Republic_Squadron	L	Subordinate	Space/Ground - Republic Clone Squadron		50	3	3	S			When the battle phase ends, return this unit to your supply.		EP123, REP, CW, STAND, COL2	
-Scout Troop Ambusher	ALTA	ALTAsub_Scout_Trooper_Ambusher	D	Subordinate	Ground/Character - Imperial Stormtrooper		40	2	1	S			Pay 0 Force -> Ambush 2		EP456, REB, STAND, COL2	
+Scout Troop Ambusher	ALTA	ALTAsub_Scout_Trooper_Ambusher_v2	D	Subordinate	Ground/Character - Imperial Stormtrooper		40	2	1	S			Pay 0 Force -> Ambush 2		EP456, REB, STAND, COL2	
 Separatist Droid Escort	ALTA	ALTAsub_Separatist_Droid_Escort	D	Subordinate	Space - Separatist Trade Federation Droid Squadron		60	2	2	S			Pay 1 Force -> Intercept		EP123, REP, CW, STAND, COL2	
 Separatist Squadron	ALTA	ALTAsub_Separatist_Squadron	D	Subordinate	Space/Ground - Separatist Trade Federation Droid Squadron		50	3	3	S			When the battle phase ends, return this unit to your supply.		EP123, REP, CW, STAND, COL2	
 Sith Detachment	ALTA	ALTAsub_Sith_Detachment	D	Subordinate	Space/Ground - Final Order Sith Eternal Squadron		40	4	4	S			Pay 1 Force -> Intercept		EP789, RES, STAND, COL2	

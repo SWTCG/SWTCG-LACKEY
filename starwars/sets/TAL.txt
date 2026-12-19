@@ -285,7 +285,7 @@ Republic Rocket Jumper	TAL	TALsub_Republic_Rocket_Jumper	L	Subordinate	Character
 Sisters of Seelah	TAL	TALsub_Sisters_of_Seelah	D	Subordinate	Ground/Character - Lost Tribe Sith Squad		40	2	2	S			Critical Hit 2 | Stealth		TOR, COL4	
 Sith Attack Fighter	TAL	TALsub_Sith_Attack_Fighter	D	Subordinate	Space - Dark Jedi - Sith Starfighter		60	2	1	S			Pay 1 Force -> Intercept		TOR, COL4	
 Star Saber XC-01 Starfighter	TAL	TALsub_Star_Saber_XC_01	L	Subordinate	Space - Old Republic Jedi Starfighter		60	2	2	S			Shields 1		TOR, COL4	
-Stinger-Class Starfighter	TAL	TALsub_Stinger_Class_Starfighter	L	Subordinate	Space - Old Republic Jedi Starfighter		70	3	1	S			Accuracy 1		TOR, COL4	
+Stinger-Class Starfighter	TAL	TALsub_Stinger_Class_Starfighter_v2	L	Subordinate	Space - Old Republic Jedi Starfighter		70	3	1	S			Accuracy 1		TOR, COL4	
 Thoughtcrier	TAL	TALsub_Thoughtcrier	N	Subordinate	Character - Force Sensitive		60	2	3	S			Whenever this unit attacks, look at your opponent's hand.		TOR, COL4	
 Tionese Raiders	TAL	TALsub_Tionese_Raiders	N	Subordinate	Space - Independent Squadron		60	2	2	S			Double Damage		TOR, COL4	
 Tythan Defenders	TAL	TALsub_Tythan_Defenders	L	Subordinate	Ground - Noghri Jedi - Soldier Squad		70	2	2	S			Armor | Stun 2		TOR, COL4	

@@ -199,7 +199,7 @@ Kyp's Dozen X-Wing	VP	VPsub_Kyp_s_Dozen_X_wing	L	Subordinate	Space - Independent
 New Republic Guard	VP	VPsub_New_Republic_Guard	L	Subordinate	Character - New Republic Bodyguard		30	3	3	S			Pay 0 Force -> Intercept		NEW, LEG, NJO, COL3	
 Praetorite Vong	VP	VPsub_Praetorite_Vong	Y	Subordinate	Character - Yuuzhan Vong Warrior		60	4	2	S			Accuracy 1 | Precision		NEW, LEG, NJO, COL3	
 Prowl (A)	VP	VPsub_Prowl_A	L	Subordinate	Character - New Republic Droid		60	2	3	S			Accuracy 1 | Damage Control 2		NEW, LEG, NJO, COL3	
-T-65XJ X-Wing	VP	VPsub_T_65XJ_X_wing	L	Subordinate	Space/Ground - New Republic Starfighter		60	2	2	S			Accuracy 1 | Shields 2		NEW, LEG, NJO, COL3	
+T-65XJ X-Wing	VP	VPsub_T_65XJ_X_wing_v2	L	Subordinate	Space/Ground - New Republic Starfighter		60	2	2	S			Accuracy 1 | Shields 2		NEW, LEG, NJO, COL3	
 Thrall Swarm	VP	VPsub_Thrall_Swarm	Y	Subordinate	Ground/Character - Slave Squad		60	2	1	S					NEW, LEG, NJO, COL3	
 X-ceptor	VP	VPsub_X_ceptor	N	Subordinate	Space - Independent Starfighter		60	2	1	S					NEW, LEG, NJO, COL3	
 Yuuzhan Vong Subaltern	VP	VPsub_Yuuzhan_Vong_Subaltern	Y	Subordinate	Character - Yuuzhan Vong Officer		40	4	4	S			Fury 2		NEW, LEG, NJO, COL3	

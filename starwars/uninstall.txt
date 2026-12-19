@@ -2,6 +2,15 @@
 
 <dateYYMMDD>260516</dateYYMMDD>
 
+<removepath>sets/setimages/15TH/15thpromo_Gardulla_the_Hutt_B.jpg</removepath>
+<removepath>sets/setimages/ALTA/ALTAsub_Droid_Scout_STAP.jpg</removepath>
+<removepath>sets/setimages/ALTA/ALTAsub_Scout_Trooper_Ambusher.jpg</removepath>
+<removepath>sets/setimages/FOR/FOR007_Chimaera_E_V2.jpg</removepath>
+<removepath>sets/setimages/TAL/TALsub_Stinger_Class_Starfighter.jpg</removepath>
+<removepath>sets/setimages/TMW/TMW198_Slave_I_O.jpg</removepath>
+<removepath>sets/setimages/TMW/TMWpromo_Slave_I_O.jpg</removepath>
+<removepath>sets/setimages/UNION/UNION172_Smuggler_Lovers.jpg</removepath>
+<removepath>sets/setimages/VP/VPsub_T_65XJ_X_wing.jpg</removepath>
 <removepath>sets/setimages/15TH/15thpromo_Skywalker_Legacy.jpg</removepath>
 <removepath>sets/setimages/AAA/AAA121_Galidraan_Battleground.jpg</removepath>
 <removepath>sets/setimages/ALTA/ALTA047_Finn_Q.jpg</removepath>
