@@ -41,10 +41,50 @@ _CONTINUATION_ENDERS = re.compile(
     r'\btimes$|\bhas$|\bhave$|'
     r'\byour$|'                         # possessive mid-phrase (e.g. "remove counters from your / Resource")
     r'\d/\d+$|'                         # stat block (cost/power/health) mid-phrase, e.g. "1 50/3/3 / CardName"
-    r'\bYuuzhan$'                       # "Yuuzhan Vong" wrapped across lines
+    r'\bYuuzhan$|'                      # "Yuuzhan Vong" wrapped across lines
+    r'\[Pilot\][^.]* Pilot\.$'          # pilot header wrapped before "The X gets:"
     r')',
     re.IGNORECASE
 )
+# Reminder text to leave out of the set file: parentheses that only restate what a keyword does.
+# To drop the reminders for a new keyword, add a line before running the script: the keyword, and a
+# regex for wording found in every copy of its reminder. Use \w+ for numbers, because the value
+# changes from card to card, and skip "this unit", because unique cards print their name there.
+# Parentheses that match nothing here are kept, since many are rules, e.g. "(after damage prevention)".
+KEYWORD_REMINDERS = {
+    'Accuracy':       r"^\(Add \+\d+ to each of this unit",
+    'Ambush':         r"If your opponent deploys, moves",
+    'Area Damage':    r"Whenever damage from .* attack causes a unit in this arena",
+    'Avenge':         r"causes one of your other units in the same arena",
+    'Backfire':       r"natural \w+.* damage to (itself|himself|herself) when the attack ends",
+    'Bombard':        r"may attack a unit in the Ground arena instead of",
+    'Bounty':         r"you gain the bounty when",
+    'Consume':        r"for each face-down card beneath",
+    'Critical Hit':   r"at least one natural six",
+    'Cunning':        r"attack dice secretly\. Show them",
+    'Damage Control': r"build step starts, you may remove (up to )?\w+ damage counter",
+    'Deflect':        r"You can play deflect only",
+    'Double Damage':  r"^\(Double (the )?damage",
+    'Evade':          r"Prevent (up to )?\w+ damage to this unit\b",
+    'Ferocity':       r"^\(Damage from .* can't be prevented",
+    'Focus':          r"power for (its|her|his) next attack",
+    'Foresight':      r"attacks, you may predict",
+    'Forewarning':    r"is attacked, you may predict",
+    'Fortitude':      r"can prevent unpreventable damage",
+    'Fury':           r"natural \w+.* additional attack dice",
+    'Intimidation':   r"for each of your opponent's units in this arena",
+    'Meditate':       r"discard pile without paying the printed cost",
+    'Overkill':       r"divide hits in excess",
+    'Protect':        r"Prevent (up to )?\w+ damage to one of your other units",
+    'Redirect':       r"attacking unit attacks the chosen unit instead",
+    'Reduced Cost':   r"cost is \d+ if the listed condition is met",
+    'Resilience':     r"at least \w+ damage counters? on.* power",
+    'Riposte':        r"natural \w+ against",
+    'Shields':        r"power as long as it.s attacking this unit",
+    'Tenacity':       r"damage, after damage prevention, for its first attack each turn",
+}
+_REMINDER = re.compile('|'.join(KEYWORD_REMINDERS.values()), re.IGNORECASE | re.DOTALL)
+
 currentSet = pd.DataFrame(columns=['Name','Set','ImageFile','Side','Type','Subtype','Cost','Speed','Power','Health','Rarity','Number','Usage','Text','Script','Classification','DraftRarity'])
 currentSet.head()
 
@@ -88,6 +128,29 @@ def _italic_line_indices(layer):
         return set()
 
 
+def removeKeywordReminders(text):
+    """Remove the reminders listed in KEYWORD_REMINDERS, keeping all other parentheses."""
+    out, pos, depth, start = [], 0, 0, 0
+    for i, ch in enumerate(text):
+        if ch == '(':
+            if depth == 0:
+                start = i
+            depth += 1
+        elif ch == ')' and depth:
+            depth -= 1
+            if depth == 0 and _REMINDER.search(text[start:i + 1]):
+                out.append(text[pos:start].rstrip())
+                pos = i + 1
+                # A quote closed inside the parentheses belongs to the ability around them
+                if text[start:pos].count('"') % 2:
+                    out.append('"')
+    if not out:
+        return text
+    out.append(text[pos:])
+    # A reminder on its own line leaves an empty clause behind
+    return re.sub(r'\s*\|\s*(?=\||$)', ' ', ''.join(out)).strip()
+
+
 def processGameText(layer, is_subordinate=False):
     """Extract game text from a PSD layer, inserting | between ability clauses.
 
@@ -98,7 +161,8 @@ def processGameText(layer, is_subordinate=False):
     Fully-italic lines are skipped only on subordinate cards: their flavor text
     follows a single \\r (not the double \\r\\r used on standard cards) and is set
     in italics. Standard cards use \\r\\r to delimit flavor text, so italic
-    detection is not applied (reminder text, which is also italic, must be kept).
+    detection is not applied (parentheses that are rules are also italic and must be
+    kept). Keyword reminders are removed at the end, by removeKeywordReminders.
     """
     try:
         text = layer.text
@@ -117,6 +181,9 @@ def processGameText(layer, is_subordinate=False):
                     .replace("\u201d", '"')
                     .replace("\u2018", "'")
                     .replace("\u2019", "'"))
+        # Pilot format: "[Pilot] X Pilot. The X gets: *ability *ability"
+        text = re.sub(r'\[Pilot\] *', '[Pilot] ', text)
+        text = re.sub(r'\* +', '*', text)
         # Identify italic lines (flavor text on subordinate cards only)
         italic_lines = _italic_line_indices(layer) if is_subordinate else set()
         # Split on line breaks and decide: new clause (|) or continuation (space)
@@ -137,7 +204,7 @@ def processGameText(layer, is_subordinate=False):
             else:
                 # New clause
                 parts.append(seg)
-        return " | ".join(parts)
+        return removeKeywordReminders(" | ".join(parts))
     except Exception:
         return "[game text]"
 

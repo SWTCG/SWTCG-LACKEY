@@ -1,6 +1,20 @@
 CHANGELOG
+
+21 Dec 2026
+---------------
+General Updates:
+- Subordinate Scripts for all cards
+- Text standardization (stuff like tap abilities will now always show as [Tap])
+
 Name Changes:
 - Dishonestly Among Thieves -> Dishonesty Among Thieves (extra 'L' removed)
+- General Leia Organa Solo's Dispair (A) -> General Leia Organa Solo's Despair (A) (spelling fixed)
+- Strength of Anakin -> Strength of Anakitus (name fixed to match the card)
+- Being the Race -> Begin the Race (spelling fixed)
+- Auxilliary Fuel Pod -> Auxiliary Fuel Pod (spelling fixed)
+- Catina Brawl -> Cantina Brawl (spelling fixed)
+- StarViper Assault Fight -> StarViper Assault Fighter (name fixed)
+- Preybird-Class Starfigher -> Preybird-Class Starfighter (missing 'T' added)
 
 1 Feb 2026
 ----------------
@@ -13,7 +27,7 @@ Name Changes:
 - Battle Protocol Droid (B) - missing (B) added to name
 - Derek "Hobbie" Klivian (A) - Quotation marks added to "Hobbie"
 - Commander Cody (D) - name fixed from "Commander Code"
-- Build on Hope - name fixed from "Built of Hope"
+- Built on Hope - name fixed from "Built of Hope"
 
 Balance/Errata:
 - Death Star II (E) - build discount changed to the first trap per turn.

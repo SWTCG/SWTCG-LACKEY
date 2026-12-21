@@ -1,9 +1,9 @@
 <version>
 
-<lastupdateYYMMDD>260712</lastupdateYYMMDD>
+<lastupdateYYMMDD>261221</lastupdateYYMMDD>
 
 <versionurl>https://lackey.swtcg.com/starwars/version.txt</versionurl>
 <updateurl>https://lackey.swtcg.com/starwars/updatelist.txt</updateurl>
-<message>Column updates</message>
+<message>Massive plugin text cleanup</message>
 
 </version>
