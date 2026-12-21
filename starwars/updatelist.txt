@@ -110,7 +110,6 @@ plugins/starwars/packs/union.jpg	https://raw.githubusercontent.com/SWTCG/SWTCG-L
 plugins/starwars/packs/VDR1.jpg	https://raw.githubusercontent.com/SWTCG/SWTCG-LACKEY/refs/heads/TMR/starwars/packs/VDR1.jpg	-79700
 plugins/starwars/packs/VP.jpg	https://raw.githubusercontent.com/SWTCG/SWTCG-LACKEY/refs/heads/TMR/starwars/packs/VP.jpg	529453
 plugins/starwars/packs/WAE.jpg	https://raw.githubusercontent.com/SWTCG/SWTCG-LACKEY/refs/heads/TMR/starwars/packs/WAE.jpg	-207097
-plugins/starwars/packs/YV.jpg	https://raw.githubusercontent.com/SWTCG/SWTCG-LACKEY/refs/heads/TMR/starwars/packs/YV.jpg	0
 plugins/starwars/sets/15TH.txt	https://raw.githubusercontent.com/SWTCG/SWTCG-LACKEY/refs/heads/TMR/starwars/sets/15TH.txt	2713510
 plugins/starwars/sets/AAA.txt	https://raw.githubusercontent.com/SWTCG/SWTCG-LACKEY/refs/heads/TMR/starwars/sets/AAA.txt	4608363
 plugins/starwars/sets/AGD.txt	https://raw.githubusercontent.com/SWTCG/SWTCG-LACKEY/refs/heads/TMR/starwars/sets/AGD.txt	7467680
@@ -221,8 +220,8 @@ plugins/starwars/sounds/chat/evade.wav	https://raw.githubusercontent.com/SWTCG/S
 plugins/starwars/sounds/chat/intercept.wav	https://raw.githubusercontent.com/SWTCG/SWTCG-LACKEY/refs/heads/TMR/starwars/sounds/chat/intercept.wav	-16545
 plugins/starwars/sounds/chat/retaliate.wav	https://raw.githubusercontent.com/SWTCG/SWTCG-LACKEY/refs/heads/TMR/starwars/sounds/chat/retaliate.wav	-38635
 CardImageURLs:		
-AAA/AAA001_Anakin_Skywalker_G_V2.jpg	https://raw.githubusercontent.com/SWTCG/SWTCG-LACKEY/refs/heads/TMR/starwars/sets/setimages/AAA/AAA001_Anakin_Skywalker_G.jpg	
-AAA/AAA002_Bando_Gora_Temple_V2.jpg	https://raw.githubusercontent.com/SWTCG/SWTCG-LACKEY/refs/heads/TMR/starwars/sets/setimages/AAA/AAA002_Bando_Gora_Temple.jpg	
+AAA/AAA001_Anakin_Skywalker_G_v3.jpg	https://raw.githubusercontent.com/SWTCG/SWTCG-LACKEY/refs/heads/TMR/starwars/sets/setimages/AAA/AAA001_Anakin_Skywalker_G_v3.jpg	
+AAA/AAA002_Bando_Gora_Temple_v3.jpg	https://raw.githubusercontent.com/SWTCG/SWTCG-LACKEY/refs/heads/TMR/starwars/sets/setimages/AAA/AAA002_Bando_Gora_Temple_v3.jpg	
 AAA/AAA003_Darth_Maul_Q.jpg	https://raw.githubusercontent.com/SWTCG/SWTCG-LACKEY/refs/heads/TMR/starwars/sets/setimages/AAA/AAA003_Darth_Maul_Q.jpg	
 AAA/AAA004_Darth_Plagueis_B.jpg	https://raw.githubusercontent.com/SWTCG/SWTCG-LACKEY/refs/heads/TMR/starwars/sets/setimages/AAA/AAA004_Darth_Plagueis_B.jpg	
 AAA/AAA005_Darth_Sidious_P.jpg	https://raw.githubusercontent.com/SWTCG/SWTCG-LACKEY/refs/heads/TMR/starwars/sets/setimages/AAA/AAA005_Darth_Sidious_P.jpg	
@@ -302,7 +301,7 @@ AAA/AAA078_Jedi_Master_and_Apprentice_L.jpg	https://raw.githubusercontent.com/SW
 AAA/AAA079_Jedi_Trials.jpg	https://raw.githubusercontent.com/SWTCG/SWTCG-LACKEY/refs/heads/TMR/starwars/sets/setimages/AAA/AAA079_Jedi_Trials.jpg	
 AAA/AAA080_Ke_Daiv_A.jpg	https://raw.githubusercontent.com/SWTCG/SWTCG-LACKEY/refs/heads/TMR/starwars/sets/setimages/AAA/AAA080_Ke_Daiv_A.jpg	
 AAA/AAA081_Komari_Vosa_B.jpg	https://raw.githubusercontent.com/SWTCG/SWTCG-LACKEY/refs/heads/TMR/starwars/sets/setimages/AAA/AAA081_Komari_Vosa_B.jpg	
-AAA/AAA082_Krayn_A_V2.jpg	https://raw.githubusercontent.com/SWTCG/SWTCG-LACKEY/refs/heads/TMR/starwars/sets/setimages/AAA/AAA082_Krayn_A.jpg	
+AAA/AAA082_Krayn_A_v3.jpg	https://raw.githubusercontent.com/SWTCG/SWTCG-LACKEY/refs/heads/TMR/starwars/sets/setimages/AAA/AAA082_Krayn_A_v3.jpg	
 AAA/AAA083_Mother_of_Shaa.jpg	https://raw.githubusercontent.com/SWTCG/SWTCG-LACKEY/refs/heads/TMR/starwars/sets/setimages/AAA/AAA083_Mother_of_Shaa.jpg	
 AAA/AAA084_Mother_Zalem_A.jpg	https://raw.githubusercontent.com/SWTCG/SWTCG-LACKEY/refs/heads/TMR/starwars/sets/setimages/AAA/AAA084_Mother_Zalem_A.jpg	
 AAA/AAA085_Murk_Lundi_A.jpg	https://raw.githubusercontent.com/SWTCG/SWTCG-LACKEY/refs/heads/TMR/starwars/sets/setimages/AAA/AAA085_Murk_Lundi_A.jpg	
@@ -742,11 +741,6 @@ ALTA/ALTApromo_Star_Wars_6.jpg	https://raw.githubusercontent.com/SWTCG/SWTCG-LAC
 ALTA/ALTApromo_Star_Wars_7.jpg	https://raw.githubusercontent.com/SWTCG/SWTCG-LACKEY/refs/heads/TMR/starwars/sets/setimages/ALTA/ALTApromo_Star_Wars_7.jpg	
 ALTA/ALTApromo_Star_Wars_8.jpg	https://raw.githubusercontent.com/SWTCG/SWTCG-LACKEY/refs/heads/TMR/starwars/sets/setimages/ALTA/ALTApromo_Star_Wars_8.jpg	
 ALTA/ALTApromo_Star_Wars_9.jpg	https://raw.githubusercontent.com/SWTCG/SWTCG-LACKEY/refs/heads/TMR/starwars/sets/setimages/ALTA/ALTApromo_Star_Wars_9.jpg	
-ALTA/ALTApromo_The_Empire_Strikes_Back.jpg	https://raw.githubusercontent.com/SWTCG/SWTCG-LACKEY/refs/heads/TMR/starwars/sets/setimages/ALTA/ALTApromo_The_Empire_Strikes_Back.jpg	
-ALTA/ALTApromo_The_Force_Awakens.jpg	https://raw.githubusercontent.com/SWTCG/SWTCG-LACKEY/refs/heads/TMR/starwars/sets/setimages/ALTA/ALTApromo_The_Force_Awakens.jpg	
-ALTA/ALTApromo_The_Last_Jedi.jpg	https://raw.githubusercontent.com/SWTCG/SWTCG-LACKEY/refs/heads/TMR/starwars/sets/setimages/ALTA/ALTApromo_The_Last_Jedi.jpg	
-ALTA/ALTApromo_The_Phantom_Menace.jpg	https://raw.githubusercontent.com/SWTCG/SWTCG-LACKEY/refs/heads/TMR/starwars/sets/setimages/ALTA/ALTApromo_The_Phantom_Menace.jpg	
-ALTA/ALTApromo_The_Rise_of_Skywalker.jpg	https://raw.githubusercontent.com/SWTCG/SWTCG-LACKEY/refs/heads/TMR/starwars/sets/setimages/ALTA/ALTApromo_The_Rise_of_Skywalker.jpg	
 ALTA/ALTA001_A_Long_Time_Ago.jpg	https://raw.githubusercontent.com/SWTCG/SWTCG-LACKEY/refs/heads/TMR/starwars/sets/setimages/ALTA/ALTA001_A_Long_Time_Ago.jpg	
 ALTA/ALTA002_A_New_Hope.jpg	https://raw.githubusercontent.com/SWTCG/SWTCG-LACKEY/refs/heads/TMR/starwars/sets/setimages/ALTA/ALTA002_A_New_Hope.jpg	
 ALTA/ALTA003_Across_the_Stars.jpg	https://raw.githubusercontent.com/SWTCG/SWTCG-LACKEY/refs/heads/TMR/starwars/sets/setimages/ALTA/ALTA003_Across_the_Stars.jpg	
@@ -1216,7 +1210,6 @@ ALTA/ALTApromo_Bad_Feeling_About_This_4.jpg	https://raw.githubusercontent.com/SW
 ALTA/ALTApromo_Bad_Feeling_About_This_5.jpg	https://raw.githubusercontent.com/SWTCG/SWTCG-LACKEY/refs/heads/TMR/starwars/sets/setimages/ALTA/ALTApromo_Bad_Feeling_About_This_5.jpg	
 ALTA/ALTApromo_Bad_Feeling_About_This_6.jpg	https://raw.githubusercontent.com/SWTCG/SWTCG-LACKEY/refs/heads/TMR/starwars/sets/setimages/ALTA/ALTApromo_Bad_Feeling_About_This_6.jpg	
 ALTA/ALTApromo_Bad_Feeling_About_This_7.jpg	https://raw.githubusercontent.com/SWTCG/SWTCG-LACKEY/refs/heads/TMR/starwars/sets/setimages/ALTA/ALTApromo_Bad_Feeling_About_This_7.jpg	
-ALTA/ALTApromo_Bad_Feeling_About_This_8.jpg	https://raw.githubusercontent.com/SWTCG/SWTCG-LACKEY/refs/heads/TMR/starwars/sets/setimages/ALTA/ALTApromo_Bad_Feeling_About_This_8.jpg	
 ALTA/ALTApromo_Bad_Feeling_About_This_8.jpg	https://raw.githubusercontent.com/SWTCG/SWTCG-LACKEY/refs/heads/TMR/starwars/sets/setimages/ALTA/ALTApromo_Bad_Feeling_About_This_8.jpg	
 ALTA/ALTApromo_Boldness_1.jpg	https://raw.githubusercontent.com/SWTCG/SWTCG-LACKEY/refs/heads/TMR/starwars/sets/setimages/ALTA/ALTApromo_Boldness_1.jpg	
 ALTA/ALTApromo_Boldness_2.jpg	https://raw.githubusercontent.com/SWTCG/SWTCG-LACKEY/refs/heads/TMR/starwars/sets/setimages/ALTA/ALTApromo_Boldness_2.jpg	

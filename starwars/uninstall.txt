@@ -2,6 +2,12 @@
 
 <dateYYMMDD>260516</dateYYMMDD>
 
+<removepath>sets/setimages/AAA/AAA001_Anakin_Skywalker_G_V2.jpg</removepath>
+<removepath>sets/setimages/AAA/AAA002_Bando_Gora_Temple_V2.jpg</removepath>
+<removepath>sets/setimages/AAA/AAA082_Krayn_A_V2.jpg</removepath>
+<removepath>sets/setimages/AAA/AAA001_Anakin_Skywalker_G.jpg</removepath>
+<removepath>sets/setimages/AAA/AAA002_Bando_Gora_Temple.jpg</removepath>
+<removepath>sets/setimages/AAA/AAA082_Krayn_A.jpg</removepath>
 <removepath>sets/setimages/15TH/15thpromo_Gardulla_the_Hutt_B.jpg</removepath>
 <removepath>sets/setimages/ALTA/ALTAsub_Droid_Scout_STAP.jpg</removepath>
 <removepath>sets/setimages/ALTA/ALTAsub_Scout_Trooper_Ambusher.jpg</removepath>
