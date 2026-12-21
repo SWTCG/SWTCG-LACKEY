@@ -1,4 +1,4 @@
-// Exports Lackey and PDF card images from PSDs.
+// Exports Lackey, HighQuality and PDF card images from PSDs.
 //
 // In the background: python3 runPhotoshop.py export <folder>
 //   Exports every PSD in the folder and prints any problems in the terminal.
@@ -12,8 +12,8 @@
 // A popup lists problems at the end; a clean run finishes silently.
 //
 // Units and non-units can be mixed: portrait or landscape is read from each
-// document's own size. Sizes, quality and the layers hidden for the PDF image
-// are set in cardImageLib.jsx.
+// document's own size. Sizes, quality, the layers hidden for the PDF image
+// and its rotation are set in cardImageLib.jsx.
 
 #target photoshop
 #include "cardImageLib.jsx"

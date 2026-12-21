@@ -8,7 +8,8 @@ Windows starts it first. Works from Windows Python and from WSL.
     python3 runPhotoshop.py fix <folder> [--fixes FILE]  # fixCardImages.jsx, default imageFixes.txt
     python3 runPhotoshop.py text <folder>                # dumpCardText.jsx
 
-Images go to scripts/CardExports/Lackey and scripts/CardExports/PDF.
+Images go to scripts/CardExports/Lackey, scripts/CardExports/HighQuality and
+scripts/CardExports/PDF.
 Exit status is 1 if the report contains an ERROR.
 """
 import argparse

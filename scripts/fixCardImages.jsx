@@ -1,5 +1,5 @@
 // Applies text fixes from imageFixes.txt to card PSDs, saves the PSDs over the
-// originals and exports their Lackey and PDF images (see exportCardImages.jsx).
+// originals and exports their Lackey, HighQuality and PDF images (see exportCardImages.jsx).
 //
 // In the background: python3 runPhotoshop.py fix <folder> [--fixes <file>]
 // From Photoshop: File > Scripts > Browse... asks for the folder and reads
@@ -14,14 +14,15 @@
 // the find text, a straight or curly quote matches any quote of the same kind.
 // The replacement is typed as written, so write curly quotes and apostrophes
 // there (“ ” ’), as the cards use them, except in typelines: their font has no
-// curly apostrophe and leaves a gap, so use ' there. If the matched text is all lowercase or
-// all caps (typelines often are), the replacement is changed to match. Text that
+// curly apostrophe and leaves a gap, so use ' there. In a typeline, if the matched text is all
+// lowercase or all caps, the replacement is changed to match. Text that
 // runs across a line break can't be replaced by the script: it reports an ERROR.
 //
 // A PSD is saved and exported only if every fix for it applies. Otherwise it
 // is closed unchanged and reported as an ERROR. FLAG marks a saved PSD worth
-// a look: a changed text layer got wider or taller (a line grew or wrapped),
-// or the card's visible text contains a straight quote or apostrophe.
+// a look: a changed text layer got wider or taller (a line grew or wrapped), a
+// changed line is now short enough for the next line's first word to fit, or the
+// card's visible text contains a straight quote or apostrophe.
 
 #target photoshop
 #include "cardImageLib.jsx"
@@ -65,8 +66,14 @@ function looseRegex(text) {
 }
 
 // Typelines are stored in lowercase on some PSDs (the font shows them as capitals),
-// so a match that is all lowercase or all caps gets the replacement in that case too.
-function matchCase(matched, replace) {
+// so a typeline match that is all lowercase or all caps gets the replacement in that case too.
+// Other text keeps the replacement as written ("unit pilot." -> "unit Pilot.").
+function isTypeline(layer) {
+    return /type ?line/i.test(layer.name);
+}
+
+function matchCase(layer, matched, replace) {
+    if (!isTypeline(layer)) return replace;
     var letters = matched.replace(/[^A-Za-z]/g, "");
     if (letters && letters === letters.toLowerCase()) return replace.toLowerCase();
     if (letters.length > 1 && letters === letters.toUpperCase()) return replace.toUpperCase();
@@ -113,19 +120,20 @@ function layerSize(layer) {
     return { w: b[2].as("px") - b[0].as("px"), h: b[3].as("px") - b[1].as("px") };
 }
 
-function allText(doc) {
-    var layers = visibleTextLayers(doc), parts = [];
+function layerTexts(layers) {
+    var parts = [];
     for (var i = 0; i < layers.length; i++) parts.push(layers[i].textItem.contents);
-    return parts.join("\n");
+    return parts;
 }
 
 function show(text) {
     return text.replace(/\r/g, " / ");
 }
 
-// Applies the fixes to doc. Returns { errors: [...], flags: [...] }.
+// Applies the fixes to doc. Returns { errors: [...], flags: [...], edits: [{layer, before}] },
+// with each changed layer and its old text in edits.
 function applyFixes(doc, fixes) {
-    var errors = [], flags = [];
+    var errors = [], flags = [], edits = [];
     var sizesBefore = [];  // [{layer, size}] for every layer a fix touches
 
     // Check every fix before changing anything.
@@ -145,7 +153,7 @@ function applyFixes(doc, fixes) {
             }
             if (!exact[matches[j].text]) exact[matches[j].text] = [];
             if (indexOfLayer(exact[matches[j].text], matches[j].layer) === -1) exact[matches[j].text].push(matches[j].layer);
-            sizesBefore.push({ layer: matches[j].layer, size: layerSize(matches[j].layer) });
+            sizesBefore.push({ layer: matches[j].layer, size: layerSize(matches[j].layer), text: matches[j].layer.textItem.contents });
         }
         plans.push({ fix: fix, exact: exact });
     }
@@ -154,18 +162,19 @@ function applyFixes(doc, fixes) {
     // After each replace, the card's visible text must be exactly the old text with that one substitution.
     for (var p = 0; p < plans.length; p++) {
         var plan = plans[p];
-        var expected = allText(doc);
+        var expected = layerTexts(layers);
         for (var text in plan.exact) {
-            var replacement = matchCase(text, plan.fix.replace);
-            expected = expected.split(text).join(replacement);
             // Select each layer the text is on: the search covers only the selected layer,
             // and Find and Replace is unavailable while an image layer is selected.
             for (var li = 0; li < plan.exact[text].length; li++) {
-                doc.activeLayer = plan.exact[text][li];
+                var target = plan.exact[text][li], at = indexOfLayer(layers, target);
+                var replacement = matchCase(target, text, plan.fix.replace);
+                expected[at] = expected[at].split(text).join(replacement);
+                doc.activeLayer = target;
                 photoshopReplace(text, replacement);
             }
         }
-        if (allText(doc) !== expected) {
+        if (layerTexts(visibleTextLayers(doc)).join("\n") !== expected.join("\n")) {
             errors.push("\"" + plan.fix.find + "\" -> \"" + plan.fix.replace + "\" didn't change the text as expected (line " + plan.fix.line + ")");
         }
     }
@@ -176,6 +185,7 @@ function applyFixes(doc, fixes) {
         var layer = sizesBefore[s].layer;
         if (seen[layer.name]) continue;
         seen[layer.name] = true;
+        edits.push({ layer: layer, before: sizesBefore[s].text, width: sizesBefore[s].size.w });
         var a = sizesBefore[s].size, b = layerSize(layer);
         if (b.w > a.w + SIZE_TOLERANCE) flags.push(layer.name + " got " + Math.round(b.w - a.w) + "px wider");
         if (Math.abs(b.h - a.h) > SIZE_TOLERANCE) flags.push(layer.name + " height changed by " + Math.round(b.h - a.h) + "px");
@@ -183,11 +193,10 @@ function applyFixes(doc, fixes) {
     var visible = visibleTextLayers(doc);
     for (var v = 0; v < visible.length; v++) {
         // The typeline font has no curly apostrophe, so a straight one is correct there.
-        var isTypeline = /typeline/i.test(visible[v].name);
-        var t = visible[v].textItem.contents, m, straight = isTypeline ? /.{0,15}".{0,15}/g : /.{0,15}['"].{0,15}/g;
+        var t = visible[v].textItem.contents, m, straight = isTypeline(visible[v]) ? /.{0,15}".{0,15}/g : /.{0,15}['"].{0,15}/g;
         while ((m = straight.exec(t)) !== null) flags.push("straight quote in " + visible[v].name + ": ..." + show(m[0]) + "...");
     }
-    return { errors: errors, flags: flags };
+    return { errors: errors, flags: flags, edits: edits };
 }
 
 function fixFolder(folder, fixesFile) {
@@ -211,6 +220,13 @@ function fixFolder(folder, fixesFile) {
             exportDoc(doc, exportLog);
             fixed++;
             var notes = result.flags.concat(exportLog);
+            // Done last, because measuring changes the open document (it's closed without saving).
+            for (var ed = 0; ed < result.edits.length; ed++) {
+                var edit = result.edits[ed], gaps = shortenedLines(edit.layer, edit.before, edit.layer.textItem.contents, edit.width);
+                for (var g = 0; g < gaps.length; g++) {
+                    notes.push(edit.layer.name + " has a short line: \"" + gaps[g].word + "\" now fits after \"..." + gaps[g].line.slice(-40) + "\"");
+                }
+            }
             report.push(name + (notes.length ? ": FLAG:\n    " + notes.join("\n    ") : ": OK"));
         } catch (e) {
             report.push(name + ": ERROR: " + e.message + (e.line ? " (script line " + e.line + ")" : ""));

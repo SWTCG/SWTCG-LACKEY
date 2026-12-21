@@ -6,6 +6,8 @@ Name Changes:
 - Being the Race -> Begin the Race (spelling fixed)
 - Auxilliary Fuel Pod -> Auxiliary Fuel Pod (spelling fixed)
 - Catina Brawl -> Cantina Brawl (spelling fixed)
+- StarViper Assault Fight -> StarViper Assault Fighter (name was cut off)
+- Preybird-Class Starfigher -> Preybird-Class Starfighter (spelling fixed)
 
 1 Feb 2026
 ----------------
