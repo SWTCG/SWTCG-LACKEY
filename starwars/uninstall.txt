@@ -1,6 +1,6 @@
 <uninstall>
 
-<dateYYMMDD>260516</dateYYMMDD>
+<dateYYMMDD>261220</dateYYMMDD>
 
 <removepath>sets/setimages/AAA/AAA001_Anakin_Skywalker_G_V2.jpg</removepath>
 <removepath>sets/setimages/AAA/AAA002_Bando_Gora_Temple_V2.jpg</removepath>

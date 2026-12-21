@@ -1,9 +1,9 @@
 <version>
 
-<lastupdateYYMMDD>260517</lastupdateYYMMDD>
+<lastupdateYYMMDD>261221</lastupdateYYMMDD>
 
-<versionurl>https://raw.githubusercontent.com/SWTCG/SWTCG-LACKEY/refs/heads/TMR/starwars/version.txt</versionurl>
-<updateurl>https://raw.githubusercontent.com/SWTCG/SWTCG-LACKEY/refs/heads/TMR/starwars/updatelist.txt</updateurl>
-<message>TMR pt</message>
+<versionurl>https://raw.githubusercontent.com/SWTCG/SWTCG-LACKEY/refs/heads/master/starwars/version.txt</versionurl>
+<updateurl>https://raw.githubusercontent.com/SWTCG/SWTCG-LACKEY/refs/heads/master/starwars/updatelist.txt</updateurl>
+<message>Massive plugin text cleanup</message>
 
 </version>
