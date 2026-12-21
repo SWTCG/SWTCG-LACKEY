@@ -1,4 +1,11 @@
 CHANGELOG
+
+21 Dec 2026
+---------------
+General Updates:
+- Subordinate Scripts for all cards
+- Text standardization (stuff like tap abilities will now always show as [Tap])
+
 Name Changes:
 - Dishonestly Among Thieves -> Dishonesty Among Thieves (extra 'L' removed)
 - General Leia Organa Solo's Dispair (A) -> General Leia Organa Solo's Despair (A) (spelling fixed)
@@ -6,8 +13,8 @@ Name Changes:
 - Being the Race -> Begin the Race (spelling fixed)
 - Auxilliary Fuel Pod -> Auxiliary Fuel Pod (spelling fixed)
 - Catina Brawl -> Cantina Brawl (spelling fixed)
-- StarViper Assault Fight -> StarViper Assault Fighter (name was cut off)
-- Preybird-Class Starfigher -> Preybird-Class Starfighter (spelling fixed)
+- StarViper Assault Fight -> StarViper Assault Fighter (name fixed)
+- Preybird-Class Starfigher -> Preybird-Class Starfighter (missing 'T' added)
 
 1 Feb 2026
 ----------------
