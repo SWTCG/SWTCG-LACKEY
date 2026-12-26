@@ -88,7 +88,7 @@ _REMINDER = re.compile('|'.join(KEYWORD_REMINDERS.values()), re.IGNORECASE | re.
 currentSet = pd.DataFrame(columns=['Name','Set','ImageFile','Side','Type','Subtype','Cost','Speed','Power','Health','Rarity','Number','Usage','Text','Script','Classification','DraftRarity'])
 currentSet.head()
 
-cardSet = "YV"
+cardSet = "20TH"
 
 cwd = os.getcwd()
 

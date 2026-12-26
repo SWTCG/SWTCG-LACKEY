@@ -45,6 +45,7 @@ ALL_CARDS = []
 NORMALIZED_NAMES = {}  # normalized name -> Card
 RANDOM_CARDS = []  # Excludes subordinates
 RANDOM_CARDS_BY_SET = {}  # Excludes subordinates
+_loaded_signature = None  # Set files' names, sizes and mtimes as of the last load
 
 NUM_TRIALS_BOT = 250_000
 
@@ -213,31 +214,65 @@ def find_close_matches(query: str, limit: int = 5) -> list[tuple[Card, float]]:
     return results[:limit]
 
 
+def _setFilesSignature():
+    """Name, size and mtime of every set file. Changes when a file is edited, added or removed."""
+    with os.scandir(SETS_FOLDER) as entries:
+        return sorted(
+            (e.name, e.stat().st_size, e.stat().st_mtime_ns) for e in entries
+            if e.name.endswith(".txt") and e.name not in IGNORED_SETS
+        )
+
+
 def loadAllCards():
     """Load all cards from TSV set files.
 
     ALL_CARDS includes all cards for direct lookups.
     RANDOM_CARDS excludes subordinates for random commands.
+    The globals are only replaced once everything has loaded, so a failed load leaves them as they were.
     """
-    global ALL_CARDS, NORMALIZED_NAMES, RANDOM_CARDS, RANDOM_CARDS_BY_SET
+    global ALL_CARDS, NORMALIZED_NAMES, RANDOM_CARDS, RANDOM_CARDS_BY_SET, _loaded_signature
 
-    ALL_CARDS, _ = loadAllSets(SETS_FOLDER, skipSubordinates=False, ignoredFiles=IGNORED_SETS)
+    # Taken before reading, so a file that changes during the load triggers another reload
+    signature = _setFilesSignature()
+    all_cards, _ = loadAllSets(SETS_FOLDER, skipSubordinates=False, ignoredFiles=IGNORED_SETS)
+    if not all_cards:
+        raise RuntimeError(f"No cards found in {SETS_FOLDER}")
 
-    NORMALIZED_NAMES = {}
-    for card in ALL_CARDS:
+    normalized_names = {}
+    for card in all_cards:
         normalized = normalize_name(card.name)
-        if normalized in NORMALIZED_NAMES:
-            NORMALIZED_NAMES[normalized] = None  # Collision - fall through to fuzzy
+        if normalized in normalized_names:
+            normalized_names[normalized] = None  # Collision - fall through to fuzzy
         else:
-            NORMALIZED_NAMES[normalized] = card
+            normalized_names[normalized] = card
 
     # Build filtered lists for random commands (exclude subordinates)
-    RANDOM_CARDS = [c for c in ALL_CARDS if c.typeline != "Subordinate"]
-    RANDOM_CARDS_BY_SET = {}
-    for card in RANDOM_CARDS:
-        RANDOM_CARDS_BY_SET.setdefault(card.setCode, []).append(card)
+    random_cards = [c for c in all_cards if c.typeline != "Subordinate"]
+    random_cards_by_set = {}
+    for card in random_cards:
+        random_cards_by_set.setdefault(card.setCode, []).append(card)
+
+    ALL_CARDS = all_cards
+    NORMALIZED_NAMES = normalized_names
+    RANDOM_CARDS = random_cards
+    RANDOM_CARDS_BY_SET = random_cards_by_set
+    _loaded_signature = signature
 
     print(f"Loaded {len(ALL_CARDS)} cards from {len(RANDOM_CARDS_BY_SET)} sets ({len(RANDOM_CARDS)} for random).")
+
+
+def reloadCardsIfChanged():
+    """Reload the cards if any set file changed since the last load (e.g. a `git pull` after a release).
+
+    Releases rename image files, so outdated cards would link to images that no longer exist.
+    If the reload fails, the old cards stay in use and the next call tries again.
+    """
+    try:
+        if _setFilesSignature() != _loaded_signature:
+            print("Set files changed, reloading cards...")
+            loadAllCards()
+    except Exception as e:
+        print(f"Card reload failed, keeping the old cards: {e}")
 
 
 def bold(s):
@@ -272,6 +307,8 @@ def findCard(cardName: str) -> Card:
     Tries normalized exact match first, then fuzzy matching with ambiguity detection.
     Raises CardNotFoundError with suggestions if no good match or ambiguous results.
     """
+    reloadCardsIfChanged()
+
     # Try normalized exact match
     normalized = normalize_name(cardName)
     exact = NORMALIZED_NAMES.get(normalized)
@@ -631,6 +668,7 @@ def run_bot_mode():
             print("Channel not found!")
             return
 
+        reloadCardsIfChanged()
         if not RANDOM_CARDS:
             print("No cards loaded!")
             return
@@ -722,6 +760,7 @@ def run_bot_mode():
 
     @client.command()
     async def random(ctx, setCode: str = None):
+        reloadCardsIfChanged()
         if not RANDOM_CARDS:
             print("No cards loaded!")
             return
@@ -758,6 +797,7 @@ def run_bot_mode():
     @client.tree.command(name="random", description="Get a random card, optionally from a specific set.")
     @app_commands.describe(set_code="Optional set code to filter by (e.g., ANH, ROTJ)")
     async def slash_random(interaction: discord.Interaction, set_code: str = None):
+        reloadCardsIfChanged()
         if not RANDOM_CARDS:
             await interaction.response.send_message("No cards loaded!", ephemeral=True)
             return

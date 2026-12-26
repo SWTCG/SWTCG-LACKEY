@@ -1,9 +1,9 @@
 <version>
 
-<lastupdateYYMMDD>261221</lastupdateYYMMDD>
+<lastupdateYYMMDD>261226</lastupdateYYMMDD>
 
-<versionurl>https://raw.githubusercontent.com/SWTCG/SWTCG-LACKEY/refs/heads/master/starwars/version.txt</versionurl>
-<updateurl>https://raw.githubusercontent.com/SWTCG/SWTCG-LACKEY/refs/heads/master/starwars/updatelist.txt</updateurl>
-<message>Massive plugin text cleanup</message>
+<versionurl>https://raw.githubusercontent.com/SWTCG/SWTCG-LACKEY/refs/heads/20TH/starwars/version.txt</versionurl>
+<updateurl>https://raw.githubusercontent.com/SWTCG/SWTCG-LACKEY/refs/heads/20TH/starwars/updatelist.txt</updateurl>
+<message>20th Anniversary playtest</message>
 
 </version>

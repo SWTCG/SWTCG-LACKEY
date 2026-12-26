@@ -2,7 +2,7 @@ import io
 from SWTCG import getCardFromLine
 
 
-setCode = "YV"
+setCode = "20TH"
 
 
 basePluginPath = "../starwars"

@@ -7,6 +7,7 @@
 
 <format>
 <label>Standard</label>
+<set>20TH</set>
 <set>YV</set>
 <set>LOTA</set>
 <set>TMR</set>
