@@ -1,9 +1,9 @@
 <version>
 
-<lastupdateYYMMDD>261226</lastupdateYYMMDD>
+<lastupdateYYMMDD>270101</lastupdateYYMMDD>
 
 <versionurl>https://raw.githubusercontent.com/SWTCG/SWTCG-LACKEY/refs/heads/20TH/starwars/version.txt</versionurl>
 <updateurl>https://raw.githubusercontent.com/SWTCG/SWTCG-LACKEY/refs/heads/20TH/starwars/updatelist.txt</updateurl>
-<message>20th Anniversary playtest</message>
+<message>Coming To See You fix</message>
 
 </version>

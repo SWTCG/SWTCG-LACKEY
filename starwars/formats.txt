@@ -1,8 +1,8 @@
 <formatdefinitions>
 
 <format>
-<label>Legacy</label>
-<set>LEG</set>
+<label>20th</label>
+<set>20TH</set>
 </format>
 
 <format>
@@ -41,7 +41,6 @@
 <set>ION</set>
 <set>BOH</set>
 </format>
-
 
 <format>
 <label>Mandoverse</label>
